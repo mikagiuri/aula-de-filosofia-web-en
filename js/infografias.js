@@ -104,7 +104,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-t2": {
   "subject": "fil",
@@ -205,7 +205,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-t3": {
   "subject": "fil",
@@ -306,7 +306,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-posverdad": {
   "subject": "fil",
@@ -391,7 +391,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-ramas": {
   "subject": "fil",
@@ -479,7 +479,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-mito-logos": {
   "subject": "fil",
@@ -566,7 +566,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-natur-cultura": {
   "subject": "fil",
@@ -645,7 +645,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-cuerpo-mente": {
   "subject": "fil",
@@ -736,7 +736,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-t4": {
   "subject": "fil",
@@ -864,7 +864,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-t5": {
   "subject": "fil",
@@ -997,7 +997,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-t6": {
   "subject": "fil",
@@ -1125,7 +1125,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-t7": {
   "subject": "fil",
@@ -1266,7 +1266,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-metafisica": {
   "subject": "fil",
@@ -1394,7 +1394,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  },
  "fil-conocer": {
   "subject": "fil",
@@ -1478,9 +1478,9 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "Kant’s synthesis",
     "big": "Without the senses, empty; without reason, blind",
-    "text": "Kant united both sources: knowledge needs the <b>data of the senses</b> and the <b>forms of reason</b>. ‘Concepts without intuitions are empty; intuitions without concepts are blind.’"
+    "text": "Kant united both sources: knowledge needs the <b>data of the senses</b> and the <b>forms of reason</b>. ‘Thoughts without content are empty; intuitions without concepts are blind.’"
    }
   ],
-  "foot": "PHILOSOPHY CLASSROOM · IES MARTÍN DE BERTENDONA · Philosophy, Year 1 of Bachillerato"
+  "foot": "PHILOSOPHY CLASSROOM · Philosophy, Year 1 of Bachillerato"
  }
 };

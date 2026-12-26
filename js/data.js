@@ -6312,7 +6312,7 @@ const QUIZZES = {
      "Because Christianity spreads and puts the salvation of the soul at the centre"
     ],
     "a": 0,
-    "fb": "With Alexander’s empire, the polis ceases to be independent; political life loses weight and philosophy focuses on how each person can be happy."
+    "fb": "With Alexander’s empire, the polis ceases to be independent; political life loses importance and philosophy focuses on how each person can be happy."
    },
    {
     "q": "In Aristippus’ hedonism, what does the motto carpe diem mean?",
@@ -9667,7 +9667,7 @@ const QUIZZES = {
     "fb": "Rawls’s first principle is that of liberties: a system of equal basic liberties compatible with the freedom of all."
    },
    {
-    "q": "In the Greek classification, each right form of government has its corrupt version. The one that corresponds to democracy is...",
+    "q": "In textbooks, the deviant form of Aristotle’s republic (politeia) is usually called...",
     "o": [
      "tyranny",
      "oligarchy",
@@ -9675,7 +9675,7 @@ const QUIZZES = {
      "aristocracy"
     ],
     "a": 2,
-    "fb": "The Greeks paired each right form with its degeneration: to democracy (government by the many) corresponds demagogy."
+    "fb": "Textbooks call it demagogy; Aristotle calls it ‘democracy’: government by the many that seeks only the interest of the poor."
    },
    {
     "q": "According to the theory, an ideology is...",
