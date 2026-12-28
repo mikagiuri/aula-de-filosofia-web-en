@@ -306,7 +306,7 @@ const ESQUEMAS_FIL = {
      "a": "Ethics"
     }
    ],
-   "idea": "Each branch is born of a great question. In the course: anthropology (Topic 2), knowledge (3), logic (4), ethics (5), politics (6) and aesthetics (7)."
+   "idea": "Each branch is born of a great question. On this website: anthropology (Topic 2), knowledge (3), metaphysics (M), logic (4), ethics (5), politics (6) and aesthetics (7)."
   }
  },
  "FIL-T2-01": {

@@ -5016,7 +5016,7 @@ const PISTAS = [
      "To get your bearings: if only the consequences counted, counting lives would seem to favour the conviction. But almost all of us feel that the judge cannot do it. The case was put forward by H. J. McCloskey in 1957.",
      "The reason lies in the structure of ethics of duty: their norms are not <em>goals</em> to be achieved as many times as possible, but <em>limits</em> on what each person may do. ‘Do not punish an innocent person’ is not fulfilled any better by punishing one to prevent other punishments.",
      "Three features follow from this. The difference between <em>doing</em> harm and <em>not preventing</em> it matters. There are <em>permissions</em> to look after one’s own life without having to maximise everyone’s good.",
-     "And some accept a <strong>threshold</strong>: in the face of a catastrophe, the limit might give way. So the ethics of duty is not blind to consequences: it says that they are not everything. In Year 2 you will see this developed in contrast with utilitarianism."
+     "And some accept a <strong>threshold</strong>: in the face of a catastrophe, the limit might give way. So the ethics of duty is not blind to consequences: it says that they are not everything. On the Year 2 website this is developed in contrast with utilitarianism."
     ],
     "comprobacion": {
      "pregunta": "For an ethics of duty, what is the norm ‘do not punish an innocent person’?",
