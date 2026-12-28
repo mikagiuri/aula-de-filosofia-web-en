@@ -998,6 +998,430 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Evolutionary biology",
+  "id": "g-fil-biologia-evolutiva",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies how species change over time. It compares fossils, bodies and genes."
+ },
+ {
+  "subject": "fil",
+  "t": "Genetics",
+  "id": "g-fil-genetica",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies heredity: what passes from parents to children and how it influences them. It works with DNA."
+ },
+ {
+  "subject": "fil",
+  "t": "Palaeoanthropology",
+  "id": "g-fil-paleoantropologia",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The part of physical anthropology that studies, through their fossils, our ancestors and the extinct species of our branch."
+ },
+ {
+  "subject": "fil",
+  "t": "Archaeology",
+  "id": "g-fil-arqueologia",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies how the groups of the past lived through the remains they left: tools, hearths, graves and settlements."
+ },
+ {
+  "subject": "fil",
+  "t": "Primatology",
+  "id": "g-fil-primatologia",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies primates. By comparing them with us, it helps us to know what we share with them."
+ },
+ {
+  "subject": "fil",
+  "t": "Psychology",
+  "id": "g-fil-psicologia",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies the mind and behaviour with experiments, observation and tests."
+ },
+ {
+  "subject": "fil",
+  "t": "Linguistics",
+  "id": "g-fil-linguistica",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies language and languages: what they are like, how they are used and how they change."
+ },
+ {
+  "subject": "fil",
+  "t": "Fixism",
+  "id": "g-fil-fijismo",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The idea that species do not change: they have always been as they are now."
+ },
+ {
+  "subject": "fil",
+  "t": "Creationism",
+  "id": "g-fil-creacionismo",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The idea that God created each species separately, just as it is now."
+ },
+ {
+  "subject": "fil",
+  "t": "Transformism",
+  "id": "g-fil-transformismo",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "Lamarck’s theory: species are transformed into one another over time. It explained the change by the use of the body and the inheritance of acquired traits."
+ },
+ {
+  "subject": "fil",
+  "t": "Fossil",
+  "id": "g-fil-fosil",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The remains or trace of a living thing of the past, preserved in the earth or in rock."
+ },
+ {
+  "subject": "fil",
+  "t": "Gene",
+  "id": "g-fil-gen",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "A piece of DNA that is inherited and influences what the body is like and how it works."
+ },
+ {
+  "subject": "fil",
+  "t": "Mutation",
+  "id": "g-fil-mutacion",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "A change in DNA. It happens by chance and, if it passes to the young, it is inherited."
+ },
+ {
+  "subject": "fil",
+  "t": "Synthetic theory",
+  "id": "g-fil-teoria-sintetica",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The union of Darwin’s natural selection with genetics, made in the 20th century. It is also called neo-Darwinism."
+ },
+ {
+  "subject": "fil",
+  "t": "Punctuated equilibrium",
+  "id": "g-fil-equilibrio-puntuado",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The theory that many species go through long periods with almost no change and change in periods that are short compared with the age of the Earth."
+ },
+ {
+  "subject": "fil",
+  "t": "Symbiogenesis",
+  "id": "g-fil-simbiogenesis",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The appearance of something new in evolution when different living things join together and end up forming a single one."
+ },
+ {
+  "subject": "fil",
+  "t": "Physical anthropology",
+  "id": "g-fil-antropologia-fisica",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies the human being as a living thing: its body, its origin and its evolution. It is also called biological anthropology."
+ },
+ {
+  "subject": "fil",
+  "t": "Primate",
+  "id": "g-fil-primate",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "A mammal of the group to which we belong, together with monkeys and apes."
+ },
+ {
+  "subject": "fil",
+  "t": "Hominid",
+  "id": "g-fil-hominido",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "Here, each species of our branch since it separated from that of the chimpanzees. Today many scientists call it a ‘hominin’ and use ‘hominid’ for the great apes too."
+ },
+ {
+  "subject": "fil",
+  "t": "Bipedalism",
+  "id": "g-fil-bipedestacion",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "Habitually walking upright, on two legs."
+ },
+ {
+  "subject": "fil",
+  "t": "Opposable thumb",
+  "id": "g-fil-pulgar-oponible",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "A thumb that can be placed opposite the other fingers and is used for gripping."
+ },
+ {
+  "subject": "fil",
+  "t": "Encephalisation",
+  "id": "g-fil-encefalizacion",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The increase in the size of the brain in relation to that of the body over the course of evolution."
+ },
+ {
+  "subject": "fil",
+  "t": "Neanderthal",
+  "id": "g-fil-neandertal",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "An extinct human being that lived in Europe and Asia until about 40,000 years ago and had children with our species. It is usually considered another species."
+ },
+ {
+  "subject": "fil",
+  "t": "Homo sapiens",
+  "id": "g-fil-homo-sapiens",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The scientific name of our species. It appears in Africa about 300,000 years ago."
+ },
+ {
+  "subject": "fil",
+  "t": "Technical capacity",
+  "id": "g-fil-capacidad-tecnica",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The capacity to make tools, use them and improve them."
+ },
+ {
+  "subject": "fil",
+  "t": "Sedentism",
+  "id": "g-fil-sedentarismo",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "A way of living in a fixed place, without going from one place to another to find food."
+ },
+ {
+  "subject": "fil",
+  "t": "Cultural evolution",
+  "id": "g-fil-evolucion-cultural",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The change of culture over time: each generation receives what came before, changes it and passes it on. It is not inherited through genes: it is learnt."
+ },
+ {
+  "subject": "fil",
+  "t": "Symbolic capacity",
+  "id": "g-fil-capacidad-simbolica",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The capacity to use one thing to stand for another and to understand what it means."
+ },
+ {
+  "subject": "fil",
+  "t": "Symbol",
+  "id": "g-fil-simbolo",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "A thing, gesture, image or word that stands for something else for a group of people."
+ },
+ {
+  "subject": "fil",
+  "t": "Articulate language",
+  "id": "g-fil-lenguaje-articulado",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "Human language: it combines units without meaning to form words, and words to form an unlimited number of sentences."
+ },
+ {
+  "subject": "fil",
+  "t": "Open world",
+  "id": "g-fil-mundo-abierto",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "An idea of Scheler’s that Gehlen takes up: the human being is not tied to an environment by instinct and has to decide how to live."
+ },
+ {
+  "subject": "fil",
+  "t": "Cultural anthropology",
+  "id": "g-fil-antropologia-cultural",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies cultures: how societies live, think and organise themselves. It works by living with them."
+ },
+ {
+  "subject": "fil",
+  "t": "Institution",
+  "id": "g-fil-institucion",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "A stable way of organising one part of life in common, with its norms and its roles."
+ },
+ {
+  "subject": "fil",
+  "t": "Agent of socialisation",
+  "id": "g-fil-agente-de-socializacion",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "A person, group or medium that teaches us to live in society."
+ },
+ {
+  "subject": "fil",
+  "t": "Status",
+  "id": "g-fil-estatus",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "The place that a person occupies in a group or in society."
+ },
+ {
+  "subject": "fil",
+  "t": "Role",
+  "id": "g-fil-rol",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "The behaviour that others expect of a person because of the place they occupy in a group."
+ },
+ {
+  "subject": "fil",
+  "t": "Personality",
+  "id": "g-fil-personalidad",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "Each person’s own way of feeling, thinking and acting, which is fairly stable over time."
+ },
+ {
+  "subject": "fil",
+  "t": "Sex",
+  "id": "g-fil-sexo",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The set of biological traits related to reproduction: chromosomes, hormones and organs."
+ },
+ {
+  "subject": "fil",
+  "t": "Gender",
+  "id": "g-fil-genero",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "The roles, norms and behaviours that each society attaches to being a man or a woman. They change from one society and one period to another."
+ },
+ {
+  "subject": "fil",
+  "t": "Cultural universal",
+  "id": "g-fil-universal-cultural",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "A feature that appears in all known societies, although each one lives it in its own way."
+ },
+ {
+  "subject": "fil",
+  "t": "Racism",
+  "id": "g-fil-racismo",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "An idea, or a way of treating people, that places some below others because of the race attributed to them."
+ },
+ {
+  "subject": "fil",
+  "t": "Ethnic group",
+  "id": "g-fil-etnia",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "A group of people that shares culture, history or language and recognises itself as a group. It is not a race."
+ },
+ {
+  "subject": "fil",
+  "t": "Innate",
+  "id": "g-fil-innato",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "What we have by biological inheritance, without having learnt it. It may appear at birth or later. The opposite is what is acquired: what is learnt or due to the environment."
+ },
+ {
+  "subject": "fil",
+  "t": "Ethology",
+  "id": "g-fil-etologia",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The science that studies the behaviour of animals, including human behaviour, and its evolution. It works above all by observing."
+ },
+ {
+  "subject": "fil",
+  "t": "Sociobiology",
+  "id": "g-fil-sociobiologia",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The part of biology that explains the social behaviour of animals by evolution and genes. Applying it to human beings is much debated."
+ },
+ {
+  "subject": "fil",
+  "t": "Behaviourism",
+  "id": "g-fil-conductismo",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "A current in psychology that studies only the behaviour that can be seen and explains it by learning."
+ },
+ {
+  "subject": "fil",
+  "t": "Biological determinism",
+  "id": "g-fil-determinismo-biologico",
+  "area": "Anthropology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The idea that genes, or biology, decide on their own what we are like and how we act."
+ },
+ {
+  "subject": "fil",
+  "t": "Social Darwinism",
+  "id": "g-fil-darwinismo-social",
+  "area": "Society",
+  "tema": "Philosophy · Topic 2",
+  "def": "The use of natural selection to justify some people or groups dominating others. It is not a theory of Darwin’s or of biology."
+ },
+ {
+  "subject": "fil",
+  "t": "Neuroscience",
+  "id": "g-fil-neurociencia",
+  "area": "Science",
+  "tema": "Philosophy · Topic 2",
+  "def": "The set of sciences that study the brain and the rest of the nervous system with images, recordings of its activity and the study of brain injuries."
+ },
+ {
+  "subject": "fil",
+  "t": "Emotion",
+  "id": "g-fil-emocion",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "For many psychologists, a quick response of the body and the mind to something that matters to us."
+ },
+ {
+  "subject": "fil",
+  "t": "Feeling",
+  "id": "g-fil-sentimiento",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "For many psychologists, a state that usually lasts longer than an emotion and that we are aware of."
+ },
+ {
+  "subject": "fil",
+  "t": "Motivation",
+  "id": "g-fil-motivacion",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "What moves us to act in order to reach a goal."
+ },
+ {
+  "subject": "fil",
+  "t": "Volition",
+  "id": "g-fil-volicion",
+  "area": "Psychology",
+  "tema": "Philosophy · Topic 2",
+  "def": "The act of choosing a goal and keeping up the effort to reach it."
+ },
+ {
+  "subject": "fil",
   "t": "Knowledge",
   "id": "g-fil-conocimiento",
   "et": "From the Latin *cognoscere*, ‘to come to know’, related to the Greek γνῶσις (*gnôsis*), ‘knowledge’.",
@@ -1278,7 +1702,10 @@ const DICCIONARIO = [
   "id": "g-fil-falacia-naturalista",
   "area": "Ethics",
   "tema": "Philosophy · Topic 5",
-  "def": "The error of deriving what ought to be from what is (is/ought): the fact that something happens does not imply that it is good."
+  "def": "The error of deriving what ought to be from what is (is/ought): the fact that something happens does not imply that it is good.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1993,6 +2420,9 @@ const DICCIONARIO = [
   "biografia": [
    "hobbes",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {

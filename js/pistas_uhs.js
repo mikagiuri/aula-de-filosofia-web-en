@@ -1159,7 +1159,7 @@ const PISTAS = [
    "titulo": "Now you know what an emotion is",
    "parrafos": [
     "An emotion unites body, experience, evaluation and a tendency to act. James places it in the body; the Stoics and Nussbaum, in a judgement. If it contains a judgement, it can be educated, as Aristotle thought.",
-    "You have it developed in the section <a href=\"#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">‘The body and the mind’</a> of Topic 2, in ‘Emotions: the body that evaluates’. To keep going: ‘Are we nature or culture?’."
+    "You have it developed in the section <a href=\"#teoria/fil-t2-ampliacion/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">‘The body and the mind’</a> of Topic 2, in ‘Emotions: the body that evaluates’. To keep going: ‘Are we nature or culture?’."
    ],
    "siguiente": "fil-naturaleza-cultura"
   }
@@ -1457,7 +1457,7 @@ const PISTAS = [
    "parrafos": [
     "Nature gives us capacities and culture develops them: without dealings with others, as happened to Victor of Aveyron, those capacities are never realised.",
     "And since instinct does not fix a single way of living for us, we make ourselves as we go: Pico called it dignity and Ortega, history. To carry on: ‘Are we free or is everything determined?’.",
-    "You have the five models of living together in the section <a href=\"#teoria/fil-t2/cultura-identidad-y-diversidad\">‘Culture, identity and diversity’</a> of Topic 2."
+    "You have the five models of living together in the section <a href=\"#teoria/fil-t2-ampliacion/cultura-identidad-y-diversidad\">‘Culture, identity and diversity’</a> of Topic 2."
    ],
    "siguiente": "fil-libertad"
   }
