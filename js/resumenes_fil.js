@@ -400,7 +400,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Humanisation",
-      "d": "becoming fully human through culture: fire, tools, farming and herding, social organisation; language links both processes"
+      "d": "the change brought by culture: fire, tools, farming and herding, social organisation; language links both processes"
      },
      {
       "t": "A deficient being",

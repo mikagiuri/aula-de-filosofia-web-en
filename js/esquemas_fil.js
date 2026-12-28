@@ -351,7 +351,7 @@ const ESQUEMAS_FIL = {
        "rel": "makes us human: the",
        "t": "Humanisation",
        "k": true,
-       "d": "Becoming fully human thanks to fire, tools, agriculture and social organisation."
+       "d": "The change brought by culture: fire, tools, agriculture and social organisation."
       },
       {
        "rel": "is transmitted through",

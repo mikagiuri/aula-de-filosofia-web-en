@@ -211,7 +211,7 @@ const DICCIONARIO = [
   "et": "*Selection*, from the Latin *seligere* (*se-* ‘apart’ + *legere* ‘to choose’).",
   "area": "Anthropology",
   "tema": "Philosophy · Topic 2",
-  "def": "A mechanism of evolution: the individuals best adapted to their environment survive and reproduce more."
+  "def": "A mechanism of evolution: the individuals that best fit their environment have more young, and these inherit their traits."
  },
  {
   "subject": "fil",
@@ -220,7 +220,7 @@ const DICCIONARIO = [
   "et": "From the Latin *homo, hominis*, ‘human being’.",
   "area": "Anthropology",
   "tema": "Philosophy · Topic 2",
-  "def": "The biological process that, over millions of years, led from the first primates to Homo sapiens."
+  "def": "Changes in the body that, over millions of years, lead to our species from the time our branch separated from that of the chimpanzees."
  },
  {
   "subject": "fil",
@@ -229,7 +229,7 @@ const DICCIONARIO = [
   "et": "From the Latin *humanus*. *Homo*, ‘human being’, is related to *humus*, ‘earth’.",
   "area": "Anthropology",
   "tema": "Philosophy · Topic 2",
-  "def": "The cultural process by which the hominid becomes fully human thanks to culture."
+  "def": "The change brought by culture: what is learnt and passed on in the group. It does not begin when hominisation ends: the two influence each other."
  },
  {
   "subject": "fil",

@@ -594,7 +594,7 @@ const INFOGRAFIAS = {
      {
       "emoji": "🚶",
       "t": "Hominisation",
-      "p": "The process that led from the first primates to <i>Homo sapiens</i>: <b>bipedal walking</b> freed the hands."
+      "p": "The process that led to <i>Homo sapiens</i> from the time our branch separated from that of the chimpanzees: <b>bipedal walking</b> freed the hands."
      },
      {
       "emoji": "🧭",
