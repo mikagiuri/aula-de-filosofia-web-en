@@ -486,6 +486,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -733,6 +734,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -987,6 +989,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-helenismo",
    "fil-montaigne-ensayos"
   ]
@@ -1014,6 +1017,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5"
   ]
  },
@@ -1039,6 +1043,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5",
    "fil-helenismo"
   ]
@@ -1699,6 +1704,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-grandes-preguntas"
   ]
  },
@@ -1853,7 +1859,7 @@ const BIOGRAFIAS = {
   "place": "Pisa (Italy)",
   "role": "physicist and astronomer",
   "idea": "Nature is written in the language of mathematics, and only controlled experiment and measurement allow us to know its laws, not the authority of Aristotle.",
-  "bio": "<p>Galileo Galilei was born in Pisa and was a professor of mathematics at Pisa and Padua. In 1609 he improved the telescope and pointed it at the sky: he observed the mountains of the Moon, the moons of Jupiter and the phases of Venus. These observations supported the Copernican system. In 1633 the Inquisition condemned him, forced him to recant and he spent his last years under house arrest near Florence.</p>\n<p>Galileo appears on this website as a key figure of the <strong>scientific revolution</strong>. He made <strong>experimentation</strong> and <strong>mathematisation</strong> the foundation of science, and his work led to the systematisation of the <strong>hypothetico-deductive method</strong>: formulating hypotheses, deducing consequences and testing them. His mechanical, quantitative physics overturned that of Aristotle and raised the need for a new philosophy, such as that of Descartes.</p>",
+  "bio": "<p>Galileo Galilei was born in Pisa and was a professor of mathematics at Pisa and Padua. In 1609 he improved the telescope and pointed it at the sky: he observed the mountains of the Moon, the moons of Jupiter and, in late 1610, the phases of Venus. These observations supported the Copernican system. In 1633 the Inquisition condemned him, forced him to recant and he spent his last years under house arrest near Florence.</p>\n<p>Galileo appears on this website as a key figure of the <strong>scientific revolution</strong>. He made <strong>experimentation</strong> and <strong>mathematisation</strong> the foundation of science, and his work led to the systematisation of the <strong>hypothetico-deductive method</strong>: formulating hypotheses, deducing consequences and testing them. His mechanical, quantitative physics overturned that of Aristotle and raised the need for a new philosophy, such as that of Descartes.</p>",
   "obras": [
    "The Starry Messenger (1610)",
    "Dialogue Concerning the Two Chief World Systems (1632)",
@@ -2043,6 +2049,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2128,6 +2135,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2392,6 +2401,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -2574,6 +2584,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
@@ -2735,7 +2746,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "herder": {
@@ -3128,6 +3140,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t3"
   ]
  },
@@ -3153,6 +3166,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t6"
   ]
  },
@@ -3229,6 +3243,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-t4"
   ]
@@ -3308,6 +3323,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -3335,6 +3351,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-marxismos"
   ]
  },
@@ -3384,7 +3401,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "venn": {
@@ -3851,6 +3869,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ciencias",
    "fil-t3"
   ]
  },
@@ -4410,6 +4429,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-marxismos"
