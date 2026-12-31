@@ -1316,7 +1316,9 @@ const CITAS = [
   "o": "On the Republic (54-51 BC), book VI, 26 (‘Dream of Scipio’), our own translation",
   "e": "ancient",
   "sen": "In the Dream of Scipio, Cicero holds that the true self is the mind or soul, not the visible mortal body: the body dies, but the soul is what we truly are.",
-  "uso": "To explain the Platonic legacy in Rome and the relationship between soul and body, or in an essay on personal identity."
+  "uso": "To explain the Platonic legacy in Rome and the relationship between soul and body, or in an essay on personal identity.",
+  "id": "ciceron",
+  "img": "media/retratos/biografias/ciceron.jpg"
  },
  {
   "c": "Do not go outside; return into yourself: truth dwells in the inner man. And if you find that your nature is changeable, go beyond yourself as well.",
@@ -1555,7 +1557,8 @@ const CITAS = [
   "e": "contemporary",
   "img": "media/retratos/museo2/weil.jpg",
   "sen": "For Simone Weil, helping someone who suffers begins with something simple and difficult: truly paying attention to them, taking an interest in their particular misfortune instead of seeing them as just another case.",
-  "uso": "To introduce Simone Weil’s ethics of attention, or in an essay on compassion, care and love of one’s neighbour."
+  "uso": "To introduce Simone Weil’s ethics of attention, or in an essay on compassion, care and love of one’s neighbour.",
+  "id": "weil"
  },
  {
   "c": "If all men are born free, how is it that all women are born slaves?, as they surely are if being subjected to the inconstant, uncertain, unknown, arbitrary will of men is the perfect condition of slavery.",
