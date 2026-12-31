@@ -5448,7 +5448,7 @@ const QUIZZES = {
      "It is accepted as a law as long as nobody has refuted it"
     ],
     "a": 0,
-    "fb": "After formulating the hypothesis its consequences are deduced and checked with experiments; if they are confirmed, it becomes a law, and if not, another is sought."
+    "fb": "After formulating the hypothesis its consequences are deduced and checked with experiments; if they hold, the hypothesis is confirmed, for the time being, and if not, it is corrected or another is sought."
    },
    {
     "q": "According to Popper, what happens to a theory that has survived many attempts to refute it?",
@@ -7991,7 +7991,7 @@ const QUIZZES = {
     "fb": "Hoaxes or fake news are invented news stories that spread at great speed, above all through social media."
    },
    {
-    "q": "According to the sceptics, what can reason attain?",
+    "q": "According to the sceptic Carneades, what can reason attain?",
     "o": [
      "Absolute and unchanging truths",
      "More or less probable opinions",
@@ -7999,7 +7999,7 @@ const QUIZZES = {
      "Agreement among all after dialogue"
     ],
     "a": 1,
-    "fb": "For the sceptics reason attains only more or less probable opinions, never absolute certainties; that is why they propose suspending judgement."
+    "fb": "For Carneades reason attains only more or less probable opinions, never absolute certainties; but the probable is enough to live and act."
    },
    {
     "q": "Of all the types of knowledge, which has attained a special prestige, according to the text?",

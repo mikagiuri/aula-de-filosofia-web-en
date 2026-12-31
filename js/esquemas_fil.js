@@ -581,7 +581,7 @@ const ESQUEMAS_FIL = {
   "block": "F1",
   "tema": "Philosophy · Topic 3",
   "title": "Science and its method",
-  "mermaid": "flowchart TD\n  ci[\"SCIENCE\"]:::axis\n  met[\"hypothetico-deductive method\"]:::key\n  h[\"problem, hypothesis, testing, law\"]\n  pop[\"Popper: falsificationism\"]:::key\n  p1[\"a theory is scientific if it can be refuted\"]\n  kuhn[\"Kuhn: paradigms\"]:::key\n  ku[\"normal science, crisis, revolution, new paradigm\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
+  "mermaid": "flowchart TD\n  ci[\"SCIENCE\"]:::axis\n  met[\"hypothetico-deductive method\"]:::key\n  h[\"problem, hypothesis, testing, hypothesis confirmed for the time being\"]\n  pop[\"Popper: falsificationism\"]:::key\n  p1[\"a theory is scientific if it can be refuted\"]\n  kuhn[\"Kuhn: paradigms\"]:::key\n  ku[\"normal science, crisis, revolution, new paradigm\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;",
   "v2": {
    "pregunta": "How does science work and how does it advance?",
    "raiz": "SCIENTIFIC KNOWLEDGE",
@@ -617,7 +617,7 @@ const ESQUEMAS_FIL = {
        "t": "Hypothetico-deductive method",
        "k": true,
        "a": "Galileo",
-       "d": "Problem, hypothesis, deduced consequences and experimental testing; if confirmed, law."
+       "d": "Problem, hypothesis, deduced consequences and experimental testing; if they hold, hypothesis confirmed, for the time being."
       }
      ]
     },

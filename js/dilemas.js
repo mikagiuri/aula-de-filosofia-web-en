@@ -131,7 +131,7 @@ const DILEMAS = [
    "What do you do when two experts contradict each other? Is there a criterion other than choosing the one you like better?"
   ],
   "ysi": "What if the study said what you already wanted to believe? Hume warned that reason is the ‘slave of the passions’: do you trust the evidence, or the evidence that suits you?",
-  "dato": "In 1847, Ignaz Semmelweis showed with data that washing hands reduced deaths of women in childbirth from 18% to 2%. Prestigious doctors rejected it for decades: the evidence contradicted their experience."
+  "dato": "In 1847, Ignaz Semmelweis ordered the doctors on his ward to wash their hands with chlorinated lime. In 1844, 8.2% of the mothers had died of puerperal fever; in 1848, 1.27%. Prestigious doctors rejected it for decades: the evidence contradicted their experience."
  },
  {
   "subject": "fil",
@@ -176,7 +176,7 @@ const DILEMAS = [
    "unidad": "fil-t2"
   },
   "preguntas": [
-   "Your cells are renewed almost completely every few years. Have you already been through the dilemma without realising it?",
+   "Many cells in your body are renewed every few years, but almost all your neurons last a lifetime. Have you already been through the dilemma, in part, without realising it?",
    "If your whole brain were copied into a computer while you remain alive, which of the two would be you? Why not both?",
    "What matters more to you to keep: your memories or your body? And what does that tell you about what you think you are?"
   ],
