@@ -59,52 +59,62 @@ const DECKS = {
    [
     "😮",
     "Wonder",
-    "The origin of philosophy: the ability to be struck by what seems obvious and to ask ‘why?’."
+    "The origin of philosophy: the ability to be struck by what seems obvious and to ask ‘why?’.",
+    "#yk8l"
    ],
    [
     "🌩️",
     "From myth to logos",
-    "The shift from explaining the world by the will of the gods (myth) to explaining it by natural causes and reasons (logos)."
+    "The shift from explaining the world by the will of the gods (myth) to explaining it by natural causes and reasons (logos).",
+    "#ny76"
    ],
    [
     "🌱",
     "Physis",
-    "Nature understood as an ordered whole (a cosmos). The first great object of philosophy."
+    "Nature understood as an ordered whole (a cosmos). The first great object of philosophy.",
+    "#1iut"
    ],
    [
     "🔑",
     "Arkhé",
-    "The first principle or origin from which all things come; what the first philosophers were looking for."
+    "The first principle or origin from which all things come; what the first philosophers were looking for.",
+    "#l3wg"
    ],
    [
     "❤️",
     "Philosophy",
-    "‘Love of wisdom’ (philía + sophía): the pursuit of knowledge for its own sake, not for its immediate usefulness."
+    "‘Love of wisdom’ (philía + sophía): the pursuit of knowledge for its own sake, not for its immediate usefulness.",
+    "#9ej1"
    ],
    [
     "❓",
     "Radical question",
-    "Philosophy goes to the root: it questions the foundations that other kinds of knowledge take for granted."
+    "Philosophy goes to the root: it questions the foundations that other kinds of knowledge take for granted.",
+    "#rgex"
    ],
    [
     "🧭",
     "Philosophical attitude",
-    "Wonder, doubt and a critical spirit: accepting nothing without reasons."
+    "Wonder, doubt and a critical spirit: accepting nothing without reasons.",
+    "#3zje"
    ],
    [
     "🧩",
     "Rational and critical knowledge",
-    "Philosophy argues, is debated and is put to the test; myth is accepted without discussion."
+    "Philosophy argues, is debated and is put to the test; myth is accepted without discussion.",
+    "#aort"
    ],
    [
     "🔬",
     "Philosophy and science",
-    "Science studies specific areas using the experimental method; philosophy asks about the whole and about its presuppositions."
+    "Science studies specific areas using the experimental method; philosophy asks about the whole and about its presuppositions.",
+    "#jc8s"
    ],
    [
     "🙏",
     "Philosophy and religion",
-    "Religion rests on faith and revelation; philosophy rests on reason alone."
+    "Religion rests on faith and revelation; philosophy rests on reason alone.",
+    "#t8nx"
    ]
   ]
  },
@@ -115,37 +125,44 @@ const DECKS = {
    [
     "🌌",
     "Metaphysics (ontology)",
-    "It asks about what is real and about the being of things."
+    "It asks about what is real and about the being of things.",
+    "#gbhi"
    ],
    [
     "🧠",
     "Epistemology (theory of knowledge)",
-    "It studies knowledge: what we can know and how."
+    "It studies knowledge: what we can know and how.",
+    "#gohh"
    ],
    [
     "⚖️",
     "Ethics",
-    "It reflects on the good, duty and how we ought to act."
+    "It reflects on the good, duty and how we ought to act.",
+    "#g2sr"
    ],
    [
     "🏛️",
     "Political philosophy",
-    "It thinks about justice, power and the organisation of society."
+    "It thinks about justice, power and the organisation of society.",
+    "#5u7a"
    ],
    [
     "🎨",
     "Aesthetics",
-    "It studies beauty and art."
+    "It studies beauty and art.",
+    "#txvx"
    ],
    [
     "🔗",
     "Logic",
-    "It studies the correctness of reasoning."
+    "It studies the correctness of reasoning.",
+    "#uu84"
    ],
    [
     "🧍",
     "Philosophical anthropology",
-    "It asks what a human being is."
+    "It asks what a human being is.",
+    "#fujn"
    ]
   ]
  },
@@ -156,57 +173,68 @@ const DECKS = {
    [
     "🧬",
     "Nature",
-    "We are living beings, the result of evolution: we share our biology with the rest of the animals."
+    "We are living beings, the result of evolution: we share our biology with the rest of the animals.",
+    "#yx20"
    ],
    [
     "🎭",
     "Culture",
-    "Everything learnt and passed on socially: language, norms, technology, art. It makes us human just as much as our genes do."
+    "Everything learnt and passed on socially: language, norms, technology, art. It makes us human just as much as our genes do.",
+    "#olh9"
    ],
    [
     "🐒",
     "Evolution",
-    "Species change over time through natural selection (Darwin and Wallace)."
+    "Species change over time through natural selection (Darwin and Wallace).",
+    "#e1uh"
    ],
    [
     "🌳",
     "Common ancestor",
-    "We do not ‘descend from the monkey’: humans and chimpanzees share a common ancestor from which both of us evolved."
+    "We do not ‘descend from the monkey’: humans and chimpanzees share a common ancestor from which both of us evolved.",
+    "#kzjq"
    ],
    [
     "🚶",
     "Hominisation",
-    "The evolutionary process that led to the present-day human being: bipedalism, the hand, the brain, language."
+    "The evolutionary process that led to the present-day human being: bipedalism, the hand, the brain, language.",
+    "#q7d7"
    ],
    [
     "🔄",
     "Nature and culture",
-    "We are not ‘just genes’ or ‘just environment’: the biological and the cultural are intertwined."
+    "We are not ‘just genes’ or ‘just environment’: the biological and the cultural are intertwined.",
+    "#fs55"
    ],
    [
     "🌍",
     "Ethnocentrism",
-    "Judging other cultures from one’s own, taking it as the only valid one."
+    "Judging other cultures from one’s own, taking it as the only valid one.",
+    "#b8y5"
    ],
    [
     "🤝",
     "Cultural relativism",
-    "Understanding each culture in its own context, without ranking them (although it raises a limit: does anything go?)."
+    "Understanding each culture in its own context, without ranking them (although it raises a limit: does anything go?).",
+    "#7h84"
    ],
    [
     "⚖️",
     "Dualism",
-    "The human being is two distinct realities: body (material) and mind or soul (immaterial). Plato and Descartes."
+    "The human being is two distinct realities: body (material) and mind or soul (immaterial). Plato and Descartes.",
+    "#0plr"
    ],
    [
     "🧠",
     "Materialist monism",
-    "Only the body exists: the mind is the activity of the brain. There is no separate ‘soul’ (Democritus, Hobbes, La Mettrie)."
+    "Only the body exists: the mind is the activity of the brain. There is no separate ‘soul’ (Democritus, Hobbes, La Mettrie).",
+    "#4ybx"
    ],
    [
     "🪞",
     "Personal identity",
-    "What makes me ‘I’ and keeps me the same despite the changes (the ship of Theseus)."
+    "What makes me ‘I’ and keeps me the same despite the changes (the ship of Theseus).",
+    "#8pe7"
    ]
   ]
  },
@@ -217,122 +245,146 @@ const DECKS = {
    [
     "🌌",
     "Metaphysics",
-    "The part of philosophy that asks what really exists and what it is ultimately like; Aristotle called it ‘first philosophy’, the study of being as being."
+    "The part of philosophy that asks what really exists and what it is ultimately like; Aristotle called it ‘first philosophy’, the study of being as being.",
+    "#l2p1"
    ],
    [
     "🎭",
     "Appearance and reality",
-    "The distinction between what things seem to be and what they really are. For Parmenides, change is appearance; for Plato, the Forms are more real than sensible things."
+    "The distinction between what things seem to be and what they really are. For Parmenides, change is appearance; for Plato, the Forms are more real than sensible things.",
+    "#tzot"
    ],
    [
     "🔢",
     "Monism, dualism and pluralism",
-    "They answer how many basic realities there are: one (Spinoza: a single substance, ‘God or Nature’), two (Descartes: thinking substance and extended substance) or many (Empedocles, Leibniz)."
+    "They answer how many basic realities there are: one (Spinoza: a single substance, ‘God or Nature’), two (Descartes: thinking substance and extended substance) or many (Empedocles, Leibniz).",
+    "#c3g2"
    ],
    [
     "⚛️",
     "Idealism and materialism",
-    "They answer what kind of reality is fundamental: matter (Democritus, Hobbes and, today, physicalism) or mind (Berkeley: ‘to be is to be perceived’)."
+    "They answer what kind of reality is fundamental: matter (Democritus, Hobbes and, today, physicalism) or mind (Berkeley: ‘to be is to be perceived’).",
+    "#cjou"
    ],
    [
     "🐴",
     "Substance and accident",
-    "Substance: what exists in itself and underlies its qualities (this horse). Accident: a quality that exists only in a substance and can change (its colour)."
+    "Substance: what exists in itself and underlies its qualities (this horse). Accident: a quality that exists only in a substance and can change (its colour).",
+    "#fs4v"
    ],
    [
     "🌳",
     "Actuality and potentiality",
-    "Actuality: what something already is; potentiality: what it can become (the acorn is an oak in potentiality). For Aristotle, to change is to make a potentiality real."
+    "Actuality: what something already is; potentiality: what it can become (the acorn is an oak in potentiality). For Aristotle, to change is to make a potentiality real.",
+    "#vgf6"
    ],
    [
     "🐉",
     "Essence and existence",
-    "Essence: what a thing is; existence: the fact that it is. You can know what a dragon is even though none exists (Avicenna, Thomas Aquinas)."
+    "Essence: what a thing is; existence: the fact that it is. You can know what a dragon is even though none exists (Avicenna, Thomas Aquinas).",
+    "#n911"
    ],
    [
     "🧩",
     "Substance dualism",
-    "For Descartes, the mind is a non-physical reality, distinct from the body. Its great difficulty is interaction: how does something that takes up no space move the arm?"
+    "For Descartes, the mind is a non-physical reality, distinct from the body. Its great difficulty is interaction: how does something that takes up no space move the arm?",
+    "#pkma"
    ],
    [
     "🧠",
     "Identity theory",
-    "Mental states are brain states, just as lightning is an electrical discharge (Place, Smart). Problem: an octopus, with a different nervous system, also seems to feel pain."
+    "Mental states are brain states, just as lightning is an electrical discharge (Place, Smart). Problem: an octopus, with a different nervous system, also seems to feel pain.",
+    "#7x15"
    ],
    [
     "⚙️",
     "Functionalism",
-    "A mental state is defined by what it does, by its function, and not by its material: a mind could run on neurons or, in principle, on silicon (Putnam)."
+    "A mental state is defined by what it does, by its function, and not by its material: a mind could run on neurons or, in principle, on silicon (Putnam).",
+    "#awyu"
    ],
    [
     "💬",
     "Turing test",
-    "Turing (1950): if, conversing in writing, we cannot tell a machine from a person, we would have no reason to deny it intelligence."
+    "Turing (1950): if, conversing in writing, we cannot tell a machine from a person, we would have no reason to deny it intelligence.",
+    "#lphd"
    ],
    [
     "🀄",
     "Chinese room",
-    "Searle’s (1980) objection to the Turing test: manipulating symbols according to rules (syntax) is not enough to understand their meaning (semantics)."
+    "Searle’s (1980) objection to the Turing test: manipulating symbols according to rules (syntax) is not enough to understand their meaning (semantics).",
+    "#tqs2"
    ],
    [
     "🔴",
     "Hard problem of consciousness",
-    "Chalmers (1995): explaining why subjective experience exists, what it feels like to see red."
+    "Chalmers (1995): explaining why subjective experience exists, what it feels like to see red.",
+    "#kq0n"
    ],
    [
     "🌊",
     "Heraclitus and Parmenides",
-    "Heraclitus: change is the key to what is real (the image of the river). Parmenides: being is one, eternal and unmoving, and change is appearance."
+    "Heraclitus: change is the key to what is real (the image of the river). Parmenides: being is one, eternal and unmoving, and change is appearance.",
+    "#4syn"
    ],
    [
     "🐢",
     "Zeno’s paradoxes",
-    "Zeno of Elea defended Parmenides with paradoxes such as that of Achilles and the tortoise: the runner never catches the tortoise that starts with a head start."
+    "Zeno of Elea defended Parmenides with paradoxes such as that of Achilles and the tortoise: the runner never catches the tortoise that starts with a head start.",
+    "#twlj"
    ],
    [
     "🎲",
     "Determinism",
-    "Everything that happens is the necessary result of what came before and of the laws of nature: there is only one possible future (‘Laplace’s demon’)."
+    "Everything that happens is the necessary result of what came before and of the laws of nature: there is only one possible future (‘Laplace’s demon’).",
+    "#2nef"
    ],
    [
     "🕊️",
     "Libertarianism",
-    "We are truly free: determinism is false, at least in our decisions (Sartre). It should not be confused with the political ideology of the same name."
+    "We are truly free: determinism is false, at least in our decisions (Sartre). It should not be confused with the political ideology of the same name.",
+    "#vxey"
    ],
    [
     "🤝",
     "Compatibilism",
-    "To be free is not to act without causes, but to act according to your own desires and reasons, with no one forcing you (Hobbes, Hume)."
+    "To be free is not to act without causes, but to act according to your own desires and reasons, with no one forcing you (Hobbes, Hume).",
+    "#v26d"
    ],
    [
     "💭",
     "Ontological argument",
-    "Anselm: God is that than which nothing greater can be thought, so he must also exist in reality. Kant: existence is not a property of the concept."
+    "Anselm: God is that than which nothing greater can be thought, so he must also exist in reality. Kant: existence is not a property of the concept.",
+    "#00h2"
    ],
    [
     "🔗",
     "Cosmological argument",
-    "It starts from the world: the chain of causes cannot go on without end and requires a first mover, a first cause, a necessary being (the five ways of Thomas Aquinas)."
+    "It starts from the world: the chain of causes cannot go on without end and requires a first mover, a first cause, a necessary being (the five ways of Thomas Aquinas).",
+    "#xqxb"
    ],
    [
     "⌚",
     "Argument from design",
-    "The order of nature, like that of a watch, requires a designer (Paley). Hume criticised the analogy and Darwin explained the order by natural selection."
+    "The order of nature, like that of a watch, requires a designer (Paley). Hume criticised the analogy and Darwin explained the order by natural selection.",
+    "#8sxh"
    ],
    [
     "⚖️",
     "Problem of evil",
-    "If God is all-powerful, all-knowing and completely good, why does the suffering of the innocent exist? The believer’s answers are called theodicy."
+    "If God is all-powerful, all-knowing and completely good, why does the suffering of the innocent exist? The believer’s answers are called theodicy.",
+    "#ciws"
    ],
    [
     "🎰",
     "Pascal’s wager",
-    "It does not prove that God exists, but that it is advisable to believe: if he exists, infinite happiness is gained; if he does not, little is lost."
+    "It does not prove that God exists, but that it is advisable to believe: if he exists, infinite happiness is gained; if he does not, little is lost.",
+    "#lbhp"
    ],
    [
     "❔",
     "Agnosticism and fideism",
-    "Agnosticism: we cannot know whether God exists (Huxley). Fideism: one comes to God through faith and not through reason (Kierkegaard is usually cited)."
+    "Agnosticism: we cannot know whether God exists (Huxley). Fideism: one comes to God through faith and not through reason (Kierkegaard is usually cited).",
+    "#vs0w"
    ]
   ]
  },
@@ -343,62 +395,74 @@ const DECKS = {
    [
     "🧠",
     "Rationalism",
-    "Reason is the main source of knowledge; innate ideas exist (Descartes)."
+    "Reason is the main source of knowledge; innate ideas exist (Descartes).",
+    "#dz6o"
    ],
    [
     "👐",
     "Empiricism",
-    "All knowledge comes from experience; the mind is born as a ‘tabula rasa’ (Locke, Hume)."
+    "All knowledge comes from experience; the mind is born as a ‘tabula rasa’ (Locke, Hume).",
+    "#m2be"
    ],
    [
     "⚖️",
     "Criticism (Kant)",
-    "Synthesis: we know using the data of experience (empiricism) and the structures of reason (rationalism)."
+    "Synthesis: we know using the data of experience (empiricism) and the structures of reason (rationalism).",
+    "#lczi"
    ],
    [
     "📝",
     "Tabula rasa",
-    "‘Blank slate’: for empiricism, the mind at birth has no ideas; experience gradually fills it."
+    "‘Blank slate’: for empiricism, the mind at birth has no ideas; experience gradually fills it.",
+    "#g6jh"
    ],
    [
     "💡",
     "Innate ideas",
-    "Ideas that reason would possess from birth (rationalism); empiricism denies them."
+    "Ideas that reason would possess from birth (rationalism); empiricism denies them.",
+    "#y82x"
    ],
    [
     "✅",
     "Truth as correspondence",
-    "What is true is what corresponds to reality, to the facts."
+    "What is true is what corresponds to reality, to the facts.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Truth as coherence",
-    "What is true is what fits without contradiction with what we already know."
+    "What is true is what fits without contradiction with what we already know.",
+    "#gios"
    ],
    [
     "🗣️",
     "Post-truth",
-    "A situation in which emotions and personal beliefs weigh more than facts in forming opinion."
+    "A situation in which emotions and personal beliefs weigh more than facts in forming opinion.",
+    "#x1mj"
    ],
    [
     "📰",
     "Hoax (fake news)",
-    "False information spread as if it were true, often in order to manipulate."
+    "False information spread as if it were true, often in order to manipulate.",
+    "#l9fe"
    ],
    [
     "🔬",
     "Science",
-    "Rigorous knowledge that formulates hypotheses and tests them against experience."
+    "Rigorous knowledge that formulates hypotheses and tests them against experience.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hypothesis",
-    "A provisional answer to a problem, which must be possible to test."
+    "A provisional answer to a problem, which must be possible to test.",
+    "#ag8l"
    ],
    [
     "❌",
     "Falsification (Popper)",
-    "A theory is scientific if it can be put to the test and, in principle, refuted."
+    "A theory is scientific if it can be put to the test and, in principle, refuted.",
+    "#6l5a"
    ]
   ]
  },
@@ -409,52 +473,62 @@ const DECKS = {
    [
     "🧠",
     "Rational",
-    "It seeks explanations through reason and arguments, not through faith, custom or authority."
+    "It seeks explanations through reason and arguments, not through faith, custom or authority.",
+    "#plbk"
    ],
    [
     "🔍",
     "Critical",
-    "It accepts nothing out of tradition or habit: it examines and demands reasons for everything."
+    "It accepts nothing out of tradition or habit: it examines and demands reasons for everything.",
+    "#eq7s"
    ],
    [
     "🌳",
     "Radical",
-    "It goes to the root (radix): it questions the foundations that other kinds of knowledge take for granted."
+    "It goes to the root (radix): it questions the foundations that other kinds of knowledge take for granted.",
+    "#i4xp"
    ],
    [
     "🌐",
     "Universal",
-    "It asks about reality as a whole, not about one specific area as the sciences do."
+    "It asks about reality as a whole, not about one specific area as the sciences do.",
+    "#soay"
    ],
    [
     "🧩",
     "Systematic",
-    "It aspires to ordered, coherent knowledge, in which ideas connect without contradiction."
+    "It aspires to ordered, coherent knowledge, in which ideas connect without contradiction.",
+    "#4s6w"
    ],
    [
     "🧭",
     "Practical",
-    "It is not just theory: it guides how to live, act and organise life together."
+    "It is not just theory: it guides how to live, act and organise life together.",
+    "#im3g"
    ],
    [
     "🕊️",
     "Autonomous",
-    "It thinks for itself, without submitting to dogmas or authorities (Kant: ‘dare to know’)."
+    "It thinks for itself, without submitting to dogmas or authorities (Kant: ‘dare to know’).",
+    "#yocn"
    ],
    [
     "♾️",
     "Open",
-    "Its questions rarely have a definitive answer: the dialogue always stays open."
+    "Its questions rarely have a definitive answer: the dialogue always stays open.",
+    "#y66h"
    ],
    [
     "😮",
     "Philosophical attitude",
-    "Wonder, doubt and the desire to know: the disposition of someone who takes nothing as obvious."
+    "Wonder, doubt and the desire to know: the disposition of someone who takes nothing as obvious.",
+    "#3zje"
    ],
    [
     "🆚",
     "As opposed to myth",
-    "Myth is accepted without discussion; philosophy argues, is debated and is put to the test."
+    "Myth is accepted without discussion; philosophy argues, is debated and is put to the test.",
+    "#atz9"
    ]
   ]
  },
@@ -465,52 +539,62 @@ const DECKS = {
    [
     "⚖️",
     "Mind–body problem",
-    "What is the relationship between the physical (body and brain) and the mental (thoughts, consciousness)?"
+    "What is the relationship between the physical (body and brain) and the mental (thoughts, consciousness)?",
+    "#d31p"
    ],
    [
     "👤",
     "Dualism",
-    "Body and mind are two distinct realities: one material and the other immaterial (Plato, Descartes)."
+    "Body and mind are two distinct realities: one material and the other immaterial (Plato, Descartes).",
+    "#0plr"
    ],
    [
     "🧠",
     "Res cogitans / res extensa",
-    "Descartes: the mind is a ‘thinking thing’ and the body an ‘extended thing’; they would be joined in the pineal gland."
+    "Descartes: the mind is a ‘thinking thing’ and the body an ‘extended thing’; they would be joined in the pineal gland.",
+    "#odfi"
    ],
    [
     "🧬",
     "Materialist monism",
-    "Only matter exists: the mind is the activity of the brain, with no separate soul."
+    "Only matter exists: the mind is the activity of the brain, with no separate soul.",
+    "#4ybx"
    ],
    [
     "💭",
     "Idealist monism",
-    "Only the mental or spiritual is real; matter would depend on the mind."
+    "Only the mental or spiritual is real; matter would depend on the mind.",
+    "#wdqj"
    ],
    [
     "👻",
     "‘Ghost in the machine’",
-    "Ryle’s criticism of dualism: there is no immaterial ‘I’ piloting the body."
+    "Ryle’s criticism of dualism: there is no immaterial ‘I’ piloting the body.",
+    "#tmzo"
    ],
    [
     "🤖",
     "Behaviourism",
-    "The mental is reduced to observable behaviour and dispositions to behave."
+    "The mental is reduced to observable behaviour and dispositions to behave.",
+    "#bm27"
    ],
    [
     "💻",
     "Functionalism",
-    "The mind is like a programme: what matters is the function it performs, not the material it is made of."
+    "The mind is like a programme: what matters is the function it performs, not the material it is made of.",
+    "#awyu"
    ],
    [
     "🌊",
     "Emergentism",
-    "Consciousness ‘emerges’ from the complexity of the brain, without being a separate substance."
+    "Consciousness ‘emerges’ from the complexity of the brain, without being a separate substance.",
+    "#jxby"
    ],
    [
     "🪆",
     "Soul (Plato)",
-    "An immaterial and immortal principle; the body would be its ‘prison’ (anthropological dualism)."
+    "An immaterial and immortal principle; the body would be its ‘prison’ (anthropological dualism).",
+    "#85yh"
    ]
   ]
  },
@@ -521,52 +605,62 @@ const DECKS = {
    [
     "🏛️",
     "Plato",
-    "Dualism: the immortal soul is trapped in the body, its ‘prison’."
+    "Dualism: the immortal soul is trapped in the body, its ‘prison’.",
+    "#xwep"
    ],
    [
     "🦉",
     "Aristotle",
-    "The human being is a ‘rational animal’ and a ‘political animal’ (zoon politikon): they live in a community."
+    "The human being is a ‘rational animal’ and a ‘political animal’ (zoon politikon): they live in a community.",
+    "#bjng"
    ],
    [
     "✝️",
     "Christianity",
-    "A person created in the image of God (imago Dei), with an immortal soul and dignity."
+    "A person created in the image of God (imago Dei), with an immortal soul and dignity.",
+    "#7uis"
    ],
    [
     "🧠",
     "Descartes",
-    "‘I think, therefore I am’: what is essential to the human being is being a thinking thing (reason)."
+    "‘I think, therefore I am’: what is essential to the human being is being a thinking thing (reason).",
+    "#i5s9"
    ],
    [
     "🔨",
     "Marx",
-    "Work and social relations define us: the human being is a ‘social being’."
+    "Work and social relations define us: the human being is a ‘social being’.",
+    "#svc9"
    ],
    [
     "⚡",
     "Nietzsche",
-    "He criticises the ‘herd’ man and proposes creating one’s own values (the overman)."
+    "He criticises the ‘herd’ man and proposes creating one’s own values (the overman).",
+    "#382w"
    ],
    [
     "🎭",
     "Sartre (existentialism)",
-    "‘Existence precedes essence’: there is no fixed nature; we make ourselves by choosing."
+    "‘Existence precedes essence’: there is no fixed nature; we make ourselves by choosing.",
+    "#iqzm"
    ],
    [
     "🐒",
     "Evolutionary naturalism",
-    "The human being is just another animal, a product of evolution (Darwin)."
+    "The human being is just another animal, a product of evolution (Darwin).",
+    "#zxz9"
    ],
    [
     "🔣",
     "Symbolic animal (Cassirer)",
-    "We live in a world of symbols: language, art, myth, religion."
+    "We live in a world of symbols: language, art, myth, religion.",
+    "#6scl"
    ],
    [
     "♀️",
     "Beauvoir",
-    "‘One is not born, but rather becomes, a woman’: what is human is also built culturally."
+    "‘One is not born, but rather becomes, a woman’: what is human is also built culturally.",
+    "#k412"
    ]
   ]
  },
@@ -577,52 +671,62 @@ const DECKS = {
    [
     "🛑",
     "Dogmatism",
-    "It trusts that reason can reach certain and definitive truths."
+    "It trusts that reason can reach certain and definitive truths.",
+    "#kuo9"
    ],
    [
     "🤔",
     "Scepticism",
-    "It doubts that we can reach secure and true knowledge."
+    "It doubts that we can reach secure and true knowledge.",
+    "#kuqd"
    ],
    [
     "⚖️",
     "Criticism (Kant)",
-    "Neither total certainty nor total doubt: we do know, but within the limits of reason."
+    "Neither total certainty nor total doubt: we do know, but within the limits of reason.",
+    "#lczi"
    ],
    [
     "🔄",
     "Relativism",
-    "There would be no absolute truths: everything would depend on the subject, the culture or the context."
+    "There would be no absolute truths: everything would depend on the subject, the culture or the context.",
+    "#qb2q"
    ],
    [
     "🌀",
     "Methodical doubt (Descartes)",
-    "Doubting everything in order to find an indubitable truth: ‘I think, therefore I am’."
+    "Doubting everything in order to find an indubitable truth: ‘I think, therefore I am’.",
+    "#hnaa"
    ],
    [
     "✅",
     "Truth as correspondence",
-    "What is true is what conforms to the facts, to reality."
+    "What is true is what conforms to the facts, to reality.",
+    "#1zdq"
    ],
    [
     "🕸️",
     "Truth as coherence",
-    "What is true is what fits without contradiction with what we already know."
+    "What is true is what fits without contradiction with what we already know.",
+    "#gios"
    ],
    [
     "🛠️",
     "Pragmatic truth",
-    "What is true is what works and gives good results in practice (James, Dewey)."
+    "What is true is what works and gives good results in practice (James, Dewey).",
+    "#ejoi"
    ],
    [
     "🤝",
     "Truth as consensus",
-    "What is true is what we would reach agreement on in a rational dialogue (Habermas)."
+    "What is true is what we would reach agreement on in a rational dialogue (Habermas).",
+    "#d3gx"
    ],
    [
     "🎯",
     "Truth and certainty",
-    "Truth: a relation with reality. Certainty: subjective conviction. They do not always coincide."
+    "Truth: a relation with reality. Certainty: subjective conviction. They do not always coincide.",
+    "#2dw0"
    ]
   ]
  },
@@ -633,52 +737,62 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "A set of reasons (premises) that support a conclusion."
+    "A set of reasons (premises) that support a conclusion.",
+    "#aabf"
    ],
    [
     "🧱",
     "Premise",
-    "Each statement offered as a reason within an argument."
+    "Each statement offered as a reason within an argument.",
+    "#3erk"
    ],
    [
     "🎯",
     "Conclusion",
-    "The idea that the argument aims to justify on the basis of the premises."
+    "The idea that the argument aims to justify on the basis of the premises.",
+    "#ex3e"
    ],
    [
     "⬇️",
     "Deduction",
-    "From the general to the particular: if the premises are true, the conclusion is necessary."
+    "From the general to the particular: if the premises are true, the conclusion is necessary.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Induction",
-    "From particular cases to a general rule: the conclusion is probable, not certain."
+    "From particular cases to a general rule: the conclusion is probable, not certain.",
+    "#jbbr"
    ],
    [
     "⚠️",
     "Fallacy",
-    "Reasoning that seems valid but is not: it convinces without justifying."
+    "Reasoning that seems valid but is not: it convinces without justifying.",
+    "#fmp6"
    ],
    [
     "💬",
     "Dialogue",
-    "Thinking together with arguments in order to get closer to the truth, not to ‘win’."
+    "Thinking together with arguments in order to get closer to the truth, not to ‘win’.",
+    "#y3uq"
    ],
    [
     "🐝",
     "Maieutics (Socrates)",
-    "‘Giving birth’ to ideas through questions: letting the other person discover for themselves."
+    "‘Giving birth’ to ideas through questions: letting the other person discover for themselves.",
+    "#3r3c"
    ],
    [
     "🎭",
     "Socratic irony",
-    "Feigning ignorance and asking questions to reveal the contradictions of the person you are talking to."
+    "Feigning ignorance and asking questions to reveal the contradictions of the person you are talking to.",
+    "#km58"
    ],
    [
     "📖",
     "Text commentary",
-    "Reading, identifying the author’s thesis and arguments, and assessing them with your own reasons."
+    "Reading, identifying the author’s thesis and arguments, and assessing them with your own reasons.",
+    "#rrnz"
    ]
   ]
  },
@@ -689,52 +803,62 @@ const DECKS = {
    [
     "🗣️",
     "Everyday knowledge",
-    "That of common sense and daily experience: practical but not very critical."
+    "That of common sense and daily experience: practical but not very critical.",
+    "#2dwo"
    ],
    [
     "🌩️",
     "Myth",
-    "It explains the world by the will of the gods; it is passed down and accepted without discussion."
+    "It explains the world by the will of the gods; it is passed down and accepted without discussion.",
+    "#gsvi"
    ],
    [
     "🙏",
     "Religion",
-    "Knowledge based on faith and revelation; it gives meaning and rules for life."
+    "Knowledge based on faith and revelation; it gives meaning and rules for life.",
+    "#mas2"
    ],
    [
     "🎨",
     "Art",
-    "Knowledge through beauty and creation; it expresses what the concept cannot say."
+    "Knowledge through beauty and creation; it expresses what the concept cannot say.",
+    "#5mjh"
    ],
    [
     "🔧",
     "Technology",
-    "Know-how: transforming reality to solve practical problems."
+    "Know-how: transforming reality to solve practical problems.",
+    "#733u"
    ],
    [
     "🔬",
     "Science",
-    "Rigorous knowledge of specific areas through hypotheses and experimentation."
+    "Rigorous knowledge of specific areas through hypotheses and experimentation.",
+    "#dr89"
    ],
    [
     "🦉",
     "Philosophy",
-    "Rational, critical and radical knowledge about reality as a whole."
+    "Rational, critical and radical knowledge about reality as a whole.",
+    "#9ej1"
    ],
    [
     "📏",
     "Theoretical vs practical",
-    "Theoretical knowledge: how things are. Practical knowledge: how to act."
+    "Theoretical knowledge: how things are. Practical knowledge: how to act.",
+    "#kpkq"
    ],
    [
     "🧠",
     "Episteme and doxa",
-    "Plato: episteme (well-founded knowledge) as opposed to doxa (opinion without foundation)."
+    "Plato: episteme (well-founded knowledge) as opposed to doxa (opinion without foundation).",
+    "#bwz4"
    ],
    [
     "🤝",
     "Philosophy and science",
-    "Science studies parts using the experimental method; philosophy asks about the whole and its meaning."
+    "Science studies parts using the experimental method; philosophy asks about the whole and its meaning.",
+    "#jc8s"
    ]
   ]
  },
@@ -745,52 +869,62 @@ const DECKS = {
    [
     "🧠",
     "Consciousness",
-    "Being aware of oneself and of the world: ‘realising that one is realising’."
+    "Being aware of oneself and of the world: ‘realising that one is realising’.",
+    "#2cun"
    ],
    [
     "🗨️",
     "Language",
-    "What makes it possible to think, communicate and build culture; a distinctive feature of what is human."
+    "What makes it possible to think, communicate and build culture; a distinctive feature of what is human.",
+    "#tfja"
    ],
    [
     "👤",
     "Person",
-    "A rational, free being with dignity; an end in itself, not a means (Kant)."
+    "A rational, free being with dignity; an end in itself, not a means (Kant).",
+    "#yhg3"
    ],
    [
     "🪞",
     "Personal identity",
-    "What makes me ‘I’ and keeps me the same despite the changes."
+    "What makes me ‘I’ and keeps me the same despite the changes.",
+    "#8pe7"
    ],
    [
     "⛵",
     "Ship of Theseus",
-    "If all my ‘parts’ change, am I still the same? The problem of identity."
+    "If all my ‘parts’ change, am I still the same? The problem of identity.",
+    "#aab3"
    ],
    [
     "🧵",
     "Identity as memory (Locke)",
-    "I am the same for as long as I remember my past as my own."
+    "I am the same for as long as I remember my past as my own.",
+    "#1oqa"
    ],
    [
     "📖",
     "Narrative identity",
-    "We are the story we tell about ourselves."
+    "We are the story we tell about ourselves.",
+    "#9u6f"
    ],
    [
     "🌌",
     "Meaning of existence",
-    "The question of the ‘what for’ of life."
+    "The question of the ‘what for’ of life.",
+    "#ndp4"
    ],
    [
     "🕳️",
     "Nihilism",
-    "The position that life lacks objective meaning or value."
+    "The position that life lacks objective meaning or value.",
+    "#dld1"
    ],
    [
     "🪨",
     "The absurd (Camus)",
-    "The clash between our craving for meaning and a world that offers none; even so, to live."
+    "The clash between our craving for meaning and a world that offers none; even so, to live.",
+    "#5jsf"
    ]
   ]
  },
@@ -801,52 +935,62 @@ const DECKS = {
    [
     "🔬",
     "Science",
-    "Rigorous knowledge that formulates hypotheses and tests them against experience."
+    "Rigorous knowledge that formulates hypotheses and tests them against experience.",
+    "#dr89"
    ],
    [
     "🧪",
     "Hypothesis",
-    "A provisional answer to a problem, which must be possible to test."
+    "A provisional answer to a problem, which must be possible to test.",
+    "#ag8l"
    ],
    [
     "🔁",
     "Scientific method",
-    "Observe, formulate hypotheses, experiment and compare the results."
+    "Observe, formulate hypotheses, experiment and compare the results.",
+    "#m72a"
    ],
    [
     "⬆️",
     "Induction",
-    "Generalising from observations; the basis of the classical experimental method."
+    "Generalising from observations; the basis of the classical experimental method.",
+    "#jbbr"
    ],
    [
     "📐",
     "Scientific law",
-    "A constant regularity between phenomena, often expressed in mathematical form."
+    "A constant regularity between phenomena, often expressed in mathematical form.",
+    "#6h2q"
    ],
    [
     "🏗️",
     "Theory",
-    "A set of laws and hypotheses that explain an area of reality."
+    "A set of laws and hypotheses that explain an area of reality.",
+    "#kux1"
    ],
    [
     "❌",
     "Falsification (Popper)",
-    "A theory is scientific if it can be put to the test and, in principle, refuted."
+    "A theory is scientific if it can be put to the test and, in principle, refuted.",
+    "#6l5a"
    ],
    [
     "🔄",
     "Paradigm (Kuhn)",
-    "A framework shared by a scientific community; it changes in ‘scientific revolutions’."
+    "A framework shared by a scientific community; it changes in ‘scientific revolutions’.",
+    "#xsqc"
    ],
    [
     "🔮",
     "Pseudoscience",
-    "What is presented as science but admits neither proof nor refutation (e.g. astrology)."
+    "What is presented as science but admits neither proof nor refutation (e.g. astrology).",
+    "#zsqr"
    ],
    [
     "⚖️",
     "Science and ethics",
-    "Can is not ought: not everything that is technically possible is morally acceptable."
+    "Can is not ought: not everything that is technically possible is morally acceptable.",
+    "#eykm"
    ]
   ]
  },
@@ -857,52 +1001,62 @@ const DECKS = {
    [
     "🗣️",
     "Post-truth",
-    "A situation in which emotions and beliefs weigh more than facts in forming opinion."
+    "A situation in which emotions and beliefs weigh more than facts in forming opinion.",
+    "#x1mj"
    ],
    [
     "📰",
     "Hoax (fake news)",
-    "False information spread as if it were true, often in order to manipulate."
+    "False information spread as if it were true, often in order to manipulate.",
+    "#l9fe"
    ],
    [
     "🧲",
     "Confirmation bias",
-    "The tendency to look for and believe only what confirms what we already think."
+    "The tendency to look for and believe only what confirms what we already think.",
+    "#fu5j"
    ],
    [
     "🫧",
     "Echo chamber",
-    "An environment where we only hear opinions like our own and they are reinforced."
+    "An environment where we only hear opinions like our own and they are reinforced.",
+    "#0vzo"
    ],
    [
     "🎣",
     "Clickbait",
-    "An exaggerated headline that aims for the click, not to inform."
+    "An exaggerated headline that aims for the click, not to inform.",
+    "#otun"
    ],
    [
     "🤖",
     "Bots and disinformation",
-    "Automated accounts that amplify hoaxes to simulate mass support."
+    "Automated accounts that amplify hoaxes to simulate mass support.",
+    "#1vsl"
    ],
    [
     "✅",
     "Verification (fact-checking)",
-    "Checking a claim against reliable sources before believing or sharing it."
+    "Checking a claim against reliable sources before believing or sharing it.",
+    "#n7hp"
    ],
    [
     "🔎",
     "Reliable source",
-    "One that is identifiable, expert and verifiable; be wary of the anonymous."
+    "One that is identifiable, expert and verifiable; be wary of the anonymous.",
+    "#gerp"
    ],
    [
     "🧠",
     "Critical thinking",
-    "Examining information with reasons before accepting or spreading it."
+    "Examining information with reasons before accepting or spreading it.",
+    "#6wth"
    ],
    [
     "🛑",
     "Before sharing",
-    "Ask yourself: who is saying it, with what evidence and with what intention?"
+    "Ask yourself: who is saying it, with what evidence and with what intention?",
+    "#1idi"
    ]
   ]
  },
@@ -913,52 +1067,62 @@ const DECKS = {
    [
     "⚖️",
     "Ethics and morality",
-    "Morality is the actual norms of a community; ethics is philosophical reflection on that morality."
+    "Morality is the actual norms of a community; ethics is philosophical reflection on that morality.",
+    "#6ix7"
    ],
    [
     "🎯",
     "Material ethics",
-    "They say what the good or the end to be pursued is (e.g. happiness)."
+    "They say what the good or the end to be pursued is (e.g. happiness).",
+    "#7mct"
    ],
    [
     "📐",
     "Formal ethics",
-    "They do not fix the content, but the form that duty must take (Kant)."
+    "They do not fix the content, but the form that duty must take (Kant).",
+    "#i8rn"
    ],
    [
     "🌿",
     "Eudaimonism",
-    "Aristotle: the end is happiness (eudaimonia), achieved through virtue."
+    "Aristotle: the end is happiness (eudaimonia), achieved through virtue.",
+    "#m3bv"
    ],
    [
     "😊",
     "Hedonism",
-    "Epicurus: the good is pleasure, understood as the absence of pain and disturbance."
+    "Epicurus: the good is pleasure, understood as the absence of pain and disturbance.",
+    "#y17z"
    ],
    [
     "📊",
     "Utilitarianism",
-    "Mill: what is good is what produces the greatest happiness for the greatest number."
+    "Mill: what is good is what produces the greatest happiness for the greatest number.",
+    "#1xtb"
    ],
    [
     "🧭",
     "Deontology",
-    "Kant: act out of duty according to the categorical imperative, not for the consequences."
+    "Kant: act out of duty according to the categorical imperative, not for the consequences.",
+    "#bcyu"
    ],
    [
     "💬",
     "Emotivism",
-    "Hume: moral judgements express feelings, not reason alone."
+    "Hume: moral judgements express feelings, not reason alone.",
+    "#54pf"
    ],
    [
     "🕊️",
     "Autonomy and heteronomy",
-    "Autonomy: giving oneself the moral law. Heteronomy: receiving it from outside."
+    "Autonomy: giving oneself the moral law. Heteronomy: receiving it from outside.",
+    "#rhn8"
    ],
    [
     "⭐",
     "Virtue",
-    "A good habit, a mean between two extremes, guided by reason (Aristotle)."
+    "A good habit, a mean between two extremes, guided by reason (Aristotle).",
+    "#y5dj"
    ]
   ]
  },
@@ -969,57 +1133,68 @@ const DECKS = {
    [
     "🪜",
     "Kohlberg: three levels",
-    "Moral judgement matures through three levels (pre-conventional, conventional and post-conventional); what matters is not the ‘yes’ or the ‘no’, but the reason you give."
+    "Moral judgement matures through three levels (pre-conventional, conventional and post-conventional); what matters is not the ‘yes’ or the ‘no’, but the reason you give.",
+    "#qskt"
    ],
    [
     "💊",
     "The Heinz dilemma",
-    "Should he steal the medicine that saves his wife? Kohlberg does not score the answer, but the kind of reasons used to justify it."
+    "Should he steal the medicine that saves his wife? Kohlberg does not score the answer, but the kind of reasons used to justify it.",
+    "#2qis"
    ],
    [
     "🗣️",
     "Gilligan: another voice",
-    "Against Kohlberg, Gilligan describes a moral voice just as mature that reasons from relationships, responsibility and care, not only from justice."
+    "Against Kohlberg, Gilligan describes a moral voice just as mature that reasons from relationships, responsibility and care, not only from justice.",
+    "#nb1t"
    ],
    [
     "🤲",
     "Ethics of care",
-    "Nel Noddings and Joan Tronto: we start from vulnerable, interdependent people; morality begins in attending to the needs of those who depend on us."
+    "Nel Noddings and Joan Tronto: we start from vulnerable, interdependent people; morality begins in attending to the needs of those who depend on us.",
+    "#dmj3"
    ],
    [
     "🩺",
     "Bioethics",
-    "Beauchamp and Childress: four principles for medical cases — autonomy, beneficence, non-maleficence and justice."
+    "Beauchamp and Childress: four principles for medical cases — autonomy, beneficence, non-maleficence and justice.",
+    "#r6vr"
    ],
    [
     "🐄",
     "Animal ethics",
-    "For Bentham the question is not whether animals can reason, but whether they can suffer; ‘speciesism’ (a term coined by Richard Ryder, 1970, which Singer popularised) is to discriminate by species."
+    "For Bentham the question is not whether animals can reason, but whether they can suffer; ‘speciesism’ (a term coined by Richard Ryder, 1970, which Singer popularised) is to discriminate by species.",
+    "#3wap"
    ],
    [
     "🤖",
     "AI ethics",
-    "Algorithms can inherit the biases of their data; the trolley dilemma reappears in self-driving cars, along with the question of who is answerable."
+    "Algorithms can inherit the biases of their data; the trolley dilemma reappears in self-driving cars, along with the question of who is answerable.",
+    "#fn05"
    ],
    [
     "⚖️",
     "Minimums and maximums (Cortina)",
-    "Minimums: what can be demanded of everyone out of justice. Maximums: the projects of a happy life that are proposed, but not imposed."
+    "Minimums: what can be demanded of everyone out of justice. Maximums: the projects of a happy life that are proposed, but not imposed.",
+    "#5bbz"
    ],
    [
     "🏛️",
     "Civic ethics",
-    "The shared morality of a plural society: common values (freedom, equality, solidarity, respect, dialogue) and human rights, without forcing everyone to believe the same thing."
+    "The shared morality of a plural society: common values (freedom, equality, solidarity, respect, dialogue) and human rights, without forcing everyone to believe the same thing.",
+    "#1lks"
    ],
    [
     "💬",
     "Dialogical ethics",
-    "With Apel and Habermas: a norm is just if all those affected could accept it after a dialogue on equal terms, with no deception or coercion."
+    "With Apel and Habermas: a norm is just if all those affected could accept it after a dialogue on equal terms, with no deception or coercion.",
+    "#gl14"
    ],
    [
     "🙅",
     "Aporophobia",
-    "A term Cortina coined in the 1990s (ABC Cultural, 1995) and made widely known in her 2017 book: rejection of, or fear towards, the poor and the destitute; often what looks like xenophobia is, at bottom, a rejection of those who ‘contribute nothing’."
+    "A term Cortina coined in the 1990s (ABC Cultural, 1995) and made widely known in her 2017 book: rejection of, or fear towards, the poor and the destitute; often what looks like xenophobia is, at bottom, a rejection of those who ‘contribute nothing’.",
+    "#bg97"
    ]
   ]
  },
@@ -1030,47 +1205,56 @@ const DECKS = {
    [
     "🌸",
     "Beauty",
-    "What produces aesthetic pleasure; sought in proportion and harmony or in the eye of the subject."
+    "What produces aesthetic pleasure; sought in proportion and harmony or in the eye of the subject.",
+    "#zck2"
    ],
    [
     "👁️",
     "Aesthetic objectivism",
-    "Beauty is in the object: proportion, order and harmony (the classical thinkers)."
+    "Beauty is in the object: proportion, order and harmony (the classical thinkers).",
+    "#i9o6"
    ],
    [
     "💭",
     "Aesthetic subjectivism",
-    "Beauty is in the subject: ‘there is no accounting for taste’."
+    "Beauty is in the subject: ‘there is no accounting for taste’.",
+    "#wbfb"
    ],
    [
     "⚖️",
     "Judgement of taste (Kant)",
-    "Disinterested pleasure without a concept, but claiming universal validity."
+    "Disinterested pleasure without a concept, but claiming universal validity.",
+    "#uzxc"
    ],
    [
     "🪞",
     "Mimesis",
-    "Art as imitation of reality (Plato, Aristotle)."
+    "Art as imitation of reality (Plato, Aristotle).",
+    "#a94i"
    ],
    [
     "❤️",
     "Expression",
-    "Art communicates and expresses emotions and moods."
+    "Art communicates and expresses emotions and moods.",
+    "#yljg"
    ],
    [
     "🔷",
     "Formalism",
-    "What matters is form: ‘art for art’s sake’."
+    "What matters is form: ‘art for art’s sake’.",
+    "#vyci"
    ],
    [
     "🏛️",
     "Institutional theory",
-    "Art is what the ‘art world’ (museums, critics) recognises as such."
+    "Art is what the ‘art world’ (museums, critics) recognises as such.",
+    "#wt0l"
    ],
    [
     "🖼️",
     "Functions of art",
-    "Aesthetic, cognitive, social and critical."
+    "Aesthetic, cognitive, social and critical.",
+    "#gjli"
    ]
   ]
  },
@@ -1081,52 +1265,62 @@ const DECKS = {
    [
     "🧩",
     "Argument",
-    "A set of statements in which some (the premises) are offered as reasons for accepting another (the conclusion)."
+    "A set of statements in which some (the premises) are offered as reasons for accepting another (the conclusion).",
+    "#aabf"
    ],
    [
     "⬇️",
     "Deduction",
-    "Reasoning in which, if the premises are true, the conclusion must be true too: it goes from the general to the particular."
+    "Reasoning in which, if the premises are true, the conclusion must be true too: it goes from the general to the particular.",
+    "#5qt7"
    ],
    [
     "⬆️",
     "Induction",
-    "Reasoning that generalises from observed cases: the conclusion is probable, never certain."
+    "Reasoning that generalises from observed cases: the conclusion is probable, never certain.",
+    "#jbbr"
    ],
    [
     "🔎",
     "Abduction",
-    "Reasoning to the best explanation: from some facts we infer the hypothesis that best explains them."
+    "Reasoning to the best explanation: from some facts we infer the hypothesis that best explains them.",
+    "#xh03"
    ],
    [
     "🧱",
     "Sound argument",
-    "A valid argument whose premises are also true: the only way to guarantee that the conclusion is true."
+    "A valid argument whose premises are also true: the only way to guarantee that the conclusion is true.",
+    "#c0t5"
    ],
    [
     "⚠️",
     "Fallacy",
-    "Faulty reasoning that looks correct and can therefore be convincing."
+    "Faulty reasoning that looks correct and can therefore be convincing.",
+    "#fmp6"
    ],
    [
     "🗣️",
     "Ad hominem",
-    "A fallacy that attacks the person arguing instead of their argument."
+    "A fallacy that attacks the person arguing instead of their argument.",
+    "#6h1l"
    ],
    [
     "🥊",
     "Straw man",
-    "A fallacy that distorts the other person’s position to make it easier to refute."
+    "A fallacy that distorts the other person’s position to make it easier to refute.",
+    "#36eh"
    ],
    [
     "🎢",
     "Slippery slope",
-    "A fallacy that assumes, without evidence, that a first step will lead to a chain of disastrous consequences."
+    "A fallacy that assumes, without evidence, that a first step will lead to a chain of disastrous consequences.",
+    "#zwnl"
    ],
    [
     "🔁",
     "Begging the question",
-    "A fallacy in which the conclusion is already assumed in the premises: what had to be proved is taken as proved."
+    "A fallacy in which the conclusion is already assumed in the premises: what had to be proved is taken as proved.",
+    "#vdok"
    ]
   ]
  },
@@ -1137,52 +1331,62 @@ const DECKS = {
    [
     "🧠",
     "Moral intellectualism",
-    "Socrates: whoever knows what the good is will do it; evil comes from ignorance."
+    "Socrates: whoever knows what the good is will do it; evil comes from ignorance.",
+    "#2aei"
    ],
    [
     "🌍",
     "Moral relativism",
-    "The Sophists: what is good and just depends on each person or each society; there are no norms valid for everyone."
+    "The Sophists: what is good and just depends on each person or each society; there are no norms valid for everyone.",
+    "#319h"
    ],
    [
     "🤝",
     "Moral universalism",
-    "There are moral principles valid for every human being, whatever their culture."
+    "There are moral principles valid for every human being, whatever their culture.",
+    "#jnol"
    ],
    [
     "❓",
     "Hypothetical imperative",
-    "Kant: a command that depends on an end (‘if you want to pass, study’); it does not bind someone who does not want that end."
+    "Kant: a command that depends on an end (‘if you want to pass, study’); it does not bind someone who does not want that end.",
+    "#29bj"
    ],
    [
     "📏",
     "Categorical imperative",
-    "Kant: an unconditional command. ‘Act only according to that maxim through which you can at the same time will that it become a universal law’."
+    "Kant: an unconditional command. ‘Act only according to that maxim through which you can at the same time will that it become a universal law’.",
+    "#fzwd"
    ],
    [
     "🫶",
     "Ethics of care",
-    "Gilligan: morality also arises from relationships, responsibility and attention to those who are vulnerable, not only from abstract rules."
+    "Gilligan: morality also arises from relationships, responsibility and attention to those who are vulnerable, not only from abstract rules.",
+    "#dmj3"
    ],
    [
     "💬",
     "Discourse ethics",
-    "Habermas and Cortina: a norm is just if everyone affected by it could accept it after a free dialogue."
+    "Habermas and Cortina: a norm is just if everyone affected by it could accept it after a free dialogue.",
+    "#l8am"
    ],
    [
     "🏛️",
     "Stoicism",
-    "Epictetus and Seneca: distinguish what depends on us from what does not, and live in accordance with reason."
+    "Epictetus and Seneca: distinguish what depends on us from what does not, and live in accordance with reason.",
+    "#dlps"
    ],
    [
     "🧭",
     "Prudence",
-    "Aristotle: φρόνησις (phrónesis), the practical wisdom that makes it possible to apply virtue to each concrete situation."
+    "Aristotle: φρόνησις (phrónesis), the practical wisdom that makes it possible to apply virtue to each concrete situation.",
+    "#1d5s"
    ],
    [
     "⚖️",
     "Moral dilemma",
-    "A situation in which two duties or values clash and both cannot be fulfilled at the same time."
+    "A situation in which two duties or values clash and both cannot be fulfilled at the same time.",
+    "#1va8"
    ]
   ]
  },
@@ -1193,52 +1397,62 @@ const DECKS = {
    [
     "💪",
     "Power",
-    "The capacity to influence the behaviour of others, even against their will."
+    "The capacity to influence the behaviour of others, even against their will.",
+    "#6w57"
    ],
    [
     "🎖️",
     "Authority",
-    "Power that is accepted as legitimate: it is obeyed because it is recognised, not only through force."
+    "Power that is accepted as legitimate: it is obeyed because it is recognised, not only through force.",
+    "#3ngs"
    ],
    [
     "✅",
     "Legitimacy",
-    "Weber: power is accepted because of tradition, because of a leader’s charisma or because of rational laws."
+    "Weber: power is accepted because of tradition, because of a leader’s charisma or because of rational laws.",
+    "#jwvw"
    ],
    [
     "👑",
     "Sovereignty",
-    "The supreme power of a State, with no other above it; in a democracy it lies with the people."
+    "The supreme power of a State, with no other above it; in a democracy it lies with the people.",
+    "#5qvl"
    ],
    [
     "🪪",
     "Citizenship",
-    "The condition of belonging to a political community, with rights and duties and the possibility of taking part in it."
+    "The condition of belonging to a political community, with rights and duties and the possibility of taking part in it.",
+    "#db0o"
    ],
    [
     "🏗️",
     "Separation of powers",
-    "Montesquieu: separate legislative, executive and judicial power so that power checks power."
+    "Montesquieu: separate legislative, executive and judicial power so that power checks power.",
+    "#jfq9"
    ],
    [
     "🗽",
     "Political liberalism",
-    "A current that puts individual freedom first and limits the power of the State in order to protect it."
+    "A current that puts individual freedom first and limits the power of the State in order to protect it.",
+    "#yo8x"
    ],
    [
     "🔨",
     "Socialism",
-    "A current that puts equality first and argues that society should control the economy to reduce inequalities."
+    "A current that puts equality first and argues that society should control the economy to reduce inequalities.",
+    "#u5ka"
    ],
    [
     "🏴",
     "Anarchism",
-    "A current that considers the State illegitimate and proposes a society organised without coercive power."
+    "A current that considers the State illegitimate and proposes a society organised without coercive power.",
+    "#cj7f"
    ],
    [
     "✋",
     "Civil disobedience",
-    "Thoreau: breaking an unjust law publicly and peacefully, accepting the punishment, in order to change it."
+    "Thoreau: breaking an unjust law publicly and peacefully, accepting the punishment, in order to change it.",
+    "#qu67"
    ]
   ]
  },
@@ -1249,52 +1463,62 @@ const DECKS = {
    [
     "🎭",
     "Catharsis",
-    "Aristotle: the purification of the emotions (pity and fear) that tragedy produces in the audience."
+    "Aristotle: the purification of the emotions (pity and fear) that tragedy produces in the audience.",
+    "#x52h"
    ],
    [
     "🏔️",
     "The sublime",
-    "Burke and Kant: the emotion we feel before what is immense or terrible (a storm, the sea), which overwhelms us and attracts us at the same time."
+    "Burke and Kant: the emotion we feel before what is immense or terrible (a storm, the sea), which overwhelms us and attracts us at the same time.",
+    "#3ftj"
    ],
    [
     "✨",
     "Genius",
-    "Kant: the talent that gives the rule to art; it creates original works that serve as models and cannot be learnt from a recipe."
+    "Kant: the talent that gives the rule to art; it creates original works that serve as models and cannot be learnt from a recipe.",
+    "#sush"
    ],
    [
     "🎨",
     "Taste",
-    "The ability to judge what is beautiful; Hume looked for a ‘standard of taste’ that is educated through practice and comparison."
+    "The ability to judge what is beautiful; Hume looked for a ‘standard of taste’ that is educated through practice and comparison.",
+    "#jplf"
    ],
    [
     "🖨️",
     "Technical reproducibility",
-    "Benjamin: photography and cinema make it possible to copy a work endlessly, and the work loses its ‘aura’ as a unique piece."
+    "Benjamin: photography and cinema make it possible to copy a work endlessly, and the work loses its ‘aura’ as a unique piece.",
+    "#g2pw"
    ],
    [
     "🏭",
     "Culture industry",
-    "Adorno and Horkheimer: culture mass-produced as a commodity, which entertains but does not invite us to think."
+    "Adorno and Horkheimer: culture mass-produced as a commodity, which entertains but does not invite us to think.",
+    "#o330"
    ],
    [
     "🚀",
     "Avant-gardes",
-    "Movements of the early twentieth century (Cubism, Dadaism, Surrealism) that break with artistic tradition."
+    "Movements of the early twentieth century (Cubism, Dadaism, Surrealism) that break with artistic tradition.",
+    "#ilj6"
    ],
    [
     "🚽",
     "Ready-made",
-    "Duchamp: an everyday object that the artist chooses and exhibits as a work, like Fountain (1917)."
+    "Duchamp: an everyday object that the artist chooses and exhibits as a work, like Fountain (1917).",
+    "#ehly"
    ],
    [
     "💡",
     "Conceptual art",
-    "Art in which what matters is the idea, more than the object or technical skill."
+    "Art in which what matters is the idea, more than the object or technical skill.",
+    "#dbzl"
    ],
    [
     "🍬",
     "Kitsch",
-    "Something that imitates the artistic in an overloaded or sentimental way, to please without demanding anything."
+    "Something that imitates the artistic in an overloaded or sentimental way, to please without demanding anything.",
+    "#lenj"
    ]
   ]
  },
@@ -1305,52 +1529,62 @@ const DECKS = {
    [
     "¬",
     "Negation (NOT)",
-    "It reverses the truth value: ¬T = F, ¬F = T. NOT logic gate."
+    "It reverses the truth value: ¬T = F, ¬F = T. NOT logic gate.",
+    "#oo55"
    ],
    [
     "∧",
     "Conjunction (AND)",
-    "‘and’: true only if both parts are. AND gate."
+    "‘and’: true only if both parts are. AND gate.",
+    "#mmax"
    ],
    [
     "∨",
     "Disjunction (OR)",
-    "Inclusive ‘or’: true if at least one part is. OR gate."
+    "Inclusive ‘or’: true if at least one part is. OR gate.",
+    "#6ijc"
    ],
    [
     "→",
     "Conditional",
-    "‘if… then’: false only if the antecedent is T and the consequent F."
+    "‘if… then’: false only if the antecedent is T and the consequent F.",
+    "#5w5s"
    ],
    [
     "↔",
     "Biconditional",
-    "‘if and only if’: true when both parts have the same value."
+    "‘if and only if’: true when both parts have the same value.",
+    "#uw0v"
    ],
    [
     "📊",
     "Truth table",
-    "It records the value of a formula for each combination of its parts."
+    "It records the value of a formula for each combination of its parts.",
+    "#p980"
    ],
    [
     "✅",
     "Valid argument",
-    "There is no row with true premises and a false conclusion."
+    "There is no row with true premises and a false conclusion.",
+    "#yd1i"
    ],
    [
     "🧮",
     "Tautology",
-    "A formula that is true in every row of its truth table."
+    "A formula that is true in every row of its truth table.",
+    "#alqk"
    ],
    [
     "🔢",
     "Boolean algebra",
-    "Boole (1854): logic as an algebra with 1 (true) and 0 (false)."
+    "Boole (1854): logic as an algebra with 1 (true) and 0 (false).",
+    "#r2bh"
    ],
    [
     "🔌",
     "Logic gates",
-    "Shannon (1938): circuits that perform AND, OR and NOT. The basis of the computer."
+    "Shannon (1938): circuits that perform AND, OR and NOT. The basis of the computer.",
+    "#6fhd"
    ]
   ]
  },
@@ -1361,52 +1595,62 @@ const DECKS = {
    [
     "🏛️",
     "The political animal",
-    "Aristotle: the human being is a zoon politikon; we live and become persons in the polis (the community)."
+    "Aristotle: the human being is a zoon politikon; we live and become persons in the polis (the community).",
+    "#no4n"
    ],
    [
     "📜",
     "The social contract",
-    "For the moderns the State is not natural, but a pact to leave the ‘state of nature’."
+    "For the moderns the State is not natural, but a pact to leave the ‘state of nature’.",
+    "#tk23"
    ],
    [
     "🐉",
     "Hobbes and the Leviathan",
-    "Faced with the ‘war of all against all’, we hand over power to an absolute sovereign who brings peace."
+    "Faced with the ‘war of all against all’, we hand over power to an absolute sovereign who brings peace.",
+    "#loic"
    ],
    [
     "⚖️",
     "Locke and the liberal State",
-    "A limited pact: natural rights (life, liberty, property), separation of powers and the right to rebel."
+    "A limited pact: natural rights (life, liberty, property), separation of powers and the right to rebel.",
+    "#y63i"
    ],
    [
     "🙋",
     "Rousseau and the general will",
-    "The people govern themselves through the general will: popular sovereignty, the root of democracy."
+    "The people govern themselves through the general will: popular sovereignty, the root of democracy.",
+    "#wky5"
    ],
    [
     "🎯",
     "Justice (Rawls)",
-    "The ‘veil of ignorance’: choosing the rules without knowing what place you will occupy; only then are they fair to everyone."
+    "The ‘veil of ignorance’: choosing the rules without knowing what place you will occupy; only then are they fair to everyone.",
+    "#bfa4"
    ],
    [
     "👑",
     "Forms of government",
-    "According to who rules: one (monarchy), a few (aristocracy) or many (democracy), each with its degeneration."
+    "According to who rules: one (monarchy), a few (aristocracy) or many (democracy), each with its degeneration.",
+    "#pzm5"
    ],
    [
     "🗳️",
     "Democracy",
-    "Popular sovereignty, freedoms, equality before the law and separation of powers; its enemies: hoaxes and inequality."
+    "Popular sovereignty, freedoms, equality before the law and separation of powers; its enemies: hoaxes and inequality.",
+    "#92wm"
    ],
    [
     "🕊️",
     "Human rights",
-    "The minimum demands of every person (1948 Declaration): a limit that no power may cross."
+    "The minimum demands of every person (1948 Declaration): a limit that no power may cross.",
+    "#ynn9"
    ],
    [
     "🛡️",
     "Rule of law",
-    "The government too is subject to the law; against it, totalitarianism (Arendt) destroys freedom."
+    "The government too is subject to the law; against it, totalitarianism (Arendt) destroys freedom.",
+    "#a4w0"
    ]
   ]
  },
@@ -1417,52 +1661,62 @@ const DECKS = {
    [
     "🌅",
     "From myth to logos",
-    "The shift from explaining the world with gods (myth) to seeking its causes with reason (logos): philosophy is born."
+    "The shift from explaining the world with gods (myth) to seeking its causes with reason (logos): philosophy is born.",
+    "#ny76"
    ],
    [
     "💧",
     "The arkhé",
-    "The first philosophers seek the arkhé: the first principle or reality from which everything comes."
+    "The first philosophers seek the arkhé: the first principle or reality from which everything comes.",
+    "#levb"
    ],
    [
     "🌊",
     "Thales of Miletus",
-    "Water is the principle of everything. The first philosopher: he seeks a natural cause, not a divine one."
+    "Water is the principle of everything. The first philosopher: he seeks a natural cause, not a divine one.",
+    "#mrt3"
    ],
    [
     "♾️",
     "Anaximander",
-    "The arkhé is the apeiron: the indefinite and unlimited, from which things arise and to which they return."
+    "The arkhé is the apeiron: the indefinite and unlimited, from which things arise and to which they return.",
+    "#durt"
    ],
    [
     "🌬️",
     "Anaximenes",
-    "Air is the principle: through condensation and rarefaction it gives rise to all things."
+    "Air is the principle: through condensation and rarefaction it gives rise to all things.",
+    "#dbee"
    ],
    [
     "🎭",
     "Xenophanes of Colophon",
-    "He criticises anthropomorphic gods: ‘if horses had gods, they would be horses’. Towards a single god."
+    "He criticises anthropomorphic gods: ‘if horses had gods, they would be horses’. Towards a single god.",
+    "#bdol"
    ],
    [
     "🔢",
     "Pythagoras of Samos",
-    "Number is the key to reality: everything is ordered according to mathematical proportions."
+    "Number is the key to reality: everything is ordered according to mathematical proportions.",
+    "#lvuj"
    ],
    [
     "🟢",
     "Parmenides of Elea",
-    "Being is, non-being is not: reality is one, eternal and unmoving; change is an illusion of the senses."
+    "Being is, non-being is not: reality is one, eternal and unmoving; change is an illusion of the senses.",
+    "#nsjv"
    ],
    [
     "🔥",
     "Heraclitus of Ephesus",
-    "Everything flows (panta rhei): permanent change governed by the logos. ‘You cannot step into the same river twice’."
+    "Everything flows (panta rhei): permanent change governed by the logos. ‘You cannot step into the same river twice’.",
+    "#0as5"
    ],
    [
     "🔬",
     "The ‘physicists’",
-    "They are called physicists because they study the physis (nature), seeking its principle and its order."
+    "They are called physicists because they study the physis (nature), seeking its principle and its order.",
+    "#tskt"
    ]
   ]
  },
@@ -1473,47 +1727,56 @@ const DECKS = {
    [
     "🎯",
     "The Hellenistic question",
-    "After Alexander, in an unstable world, philosophy seeks above all how to attain happiness and serenity."
+    "After Alexander, in an unstable world, philosophy seeks above all how to attain happiness and serenity.",
+    "#41ld"
    ],
    [
     "🌿",
     "Epicureans",
-    "Epicurus: happiness is serene pleasure and the absence of pain and disturbance (ataraxia); satisfy only natural and necessary desires."
+    "Epicurus: happiness is serene pleasure and the absence of pain and disturbance (ataraxia); satisfy only natural and necessary desires.",
+    "#p559"
    ],
    [
     "💊",
     "The tetrapharmakos",
-    "Epicurus’ ‘fourfold remedy’: do not fear the gods or death; pleasure is easy to attain and pain is bearable."
+    "Epicurus’ ‘fourfold remedy’: do not fear the gods or death; pleasure is easy to attain and pain is bearable.",
+    "#k35d"
    ],
    [
     "🏛️",
     "Stoics",
-    "Zeno, Seneca: live according to nature and reason; accept with serenity what does not depend on us (apatheia)."
+    "Zeno, Seneca: live according to nature and reason; accept with serenity what does not depend on us (apatheia).",
+    "#2kyy"
    ],
    [
     "🪵",
     "Cynics",
-    "Diogenes: happiness is autarky (being self-sufficient), living according to nature and scorning luxuries and conventions."
+    "Diogenes: happiness is autarky (being self-sufficient), living according to nature and scorning luxuries and conventions.",
+    "#ldyr"
    ],
    [
     "❓",
     "Sceptics",
-    "Pyrrho: since we cannot be sure of anything, we must suspend judgement (epoché); this is how tranquillity is reached."
+    "Pyrrho: since we cannot be sure of anything, we must suspend judgement (epoché); this is how tranquillity is reached.",
+    "#itxn"
    ],
    [
     "😌",
     "Ataraxia",
-    "The common goal: the absence of disturbance, serenity of the soul. Each school proposes a different path."
+    "The common goal: the absence of disturbance, serenity of the soul. Each school proposes a different path.",
+    "#q3ao"
    ],
    [
     "🌍",
     "Cosmopolitanism",
-    "One is no longer just a citizen of a polis: the sage feels like a ‘citizen of the world’ (above all the Stoics and Cynics)."
+    "One is no longer just a citizen of a polis: the sage feels like a ‘citizen of the world’ (above all the Stoics and Cynics).",
+    "#0ibe"
    ],
    [
     "⚖️",
     "What depends on me",
-    "Stoicism: distinguishing what is in my hands (my judgements and actions) from what is not, so as not to suffer over what I cannot change."
+    "Stoicism: distinguishing what is in my hands (my judgements and actions) from what is not, so as not to suffer over what I cannot change.",
+    "#yrvv"
    ]
   ]
  }
