@@ -2904,10 +2904,10 @@ const QUIZZES = {
    {
     "q": "What does the idea that we are ‘nature and culture’ claim?",
     "o": [
-     "That only genes determine us.",
-     "That only the environment determines us.",
-     "That the biological and the learnt are intertwined and both make us who we are.",
-     "That culture has no influence on the human being."
+     "That only our genes determine us, wherever we live.",
+     "That only the environment in which we grow up determines us.",
+     "That the biological and the learnt are intertwined in us.",
+     "That culture does not influence human beings, it only adorns them."
     ],
     "a": 2,
     "fb": "Neither ‘just genes’ nor ‘just environment’: nature and culture are intertwined."
@@ -2915,10 +2915,10 @@ const QUIZZES = {
    {
     "q": "‘Humans descend from the monkey.’ Is that correct?",
     "o": [
-     "Yes, we come directly from today’s chimpanzee.",
-     "No: humans and chimpanzees share a common ancestor from which both evolved.",
-     "Yes, but only in Europe.",
-     "No, because species do not change."
+     "Yes: we come from today’s chimpanzee, which stopped changing.",
+     "No: humans and chimpanzees have a common ancestor.",
+     "Yes, but only the first humans, not those of today.",
+     "No: species do not change, they have always been the same."
     ],
     "a": 1,
     "fb": "We do not descend from today’s monkeys; we share a common ancestor with them."
@@ -2926,10 +2926,10 @@ const QUIZZES = {
    {
     "q": "Who explained evolution by natural selection?",
     "o": [
-     "Plato.",
+     "Aristotle, together with Plato.",
      "Lamarck on his own.",
      "Darwin, together with Wallace.",
-     "Descartes."
+     "Descartes, together with Galileo."
     ],
     "a": 2,
     "fb": "Darwin and Wallace formulated evolution by natural selection."
@@ -2937,10 +2937,10 @@ const QUIZZES = {
    {
     "q": "Dualism about the human being holds that…",
     "o": [
-     "only the body exists.",
-     "the human being is two realities: body (material) and mind or soul (immaterial).",
-     "the soul does not exist.",
-     "body and mind are the same as the brain."
+     "only the body exists, and the soul is an invention.",
+     "we are two realities: a body and a mind or soul.",
+     "the soul is the form of the body and dies with it.",
+     "body and mind are the same thing, seen in two ways."
     ],
     "a": 1,
     "fb": "Dualism (Plato, Descartes): material body + immaterial mind or soul."
@@ -2948,10 +2948,10 @@ const QUIZZES = {
    {
     "q": "What does materialist monism defend?",
     "o": [
-     "That there is an immortal soul separate from the body.",
+     "That there is an immortal soul that lives on without the body.",
      "That only the body exists and the mind is the activity of the brain.",
-     "That reality is only spiritual.",
-     "That the body is a prison for the soul."
+     "That reality is only spiritual and the body, an appearance.",
+     "That the body is a prison from which the soul wants to escape."
     ],
     "a": 1,
     "fb": "For materialist monism there is only body: the mind is brain activity."
@@ -2959,10 +2959,10 @@ const QUIZZES = {
    {
     "q": "What is ethnocentrism?",
     "o": [
-     "Understanding each culture in its context.",
-     "Judging other cultures from one’s own, as if it were the only valid one.",
-     "Rejecting one’s own culture.",
-     "Studying human evolution."
+     "Understanding each culture in its context, without judging it.",
+     "Judging other cultures by the measure of one’s own.",
+     "Rejecting one’s own culture because one believes it inferior.",
+     "Studying how an ethnic group has changed over time."
     ],
     "a": 1,
     "fb": "Ethnocentrism: taking one’s own culture as the measure of all others."
@@ -2970,10 +2970,10 @@ const QUIZZES = {
    {
     "q": "Cultural relativism proposes…",
     "o": [
-     "ranking cultures from best to worst.",
-     "understanding each culture in its context, without considering it superior or inferior.",
-     "imposing a universal culture.",
-     "denying that cultures exist."
+     "ranking cultures from best to worst, according to their technology.",
+     "understanding each culture in its context, without hierarchies.",
+     "extending a single universal culture to all peoples.",
+     "denying that there are differences between cultures."
     ],
     "a": 1,
     "fb": "Cultural relativism: understanding each culture in its context (although it raises the limit of ‘does anything go?’)."
@@ -2981,10 +2981,10 @@ const QUIZZES = {
    {
     "q": "The ‘ship of Theseus’, whose planks are all replaced, illustrates the problem of…",
     "o": [
-     "the evolution of species.",
-     "personal identity: what makes me stay ‘I’ despite the changes.",
-     "the difference between myth and logos.",
-     "the existence of God."
+     "evolution: how some species come from others.",
+     "identity: what makes me still be me if everything changes.",
+     "the difference between myth, which tells stories, and logos, which gives reasons.",
+     "the existence of God as builder of the world."
     ],
     "a": 1,
     "fb": "It is the classic problem of personal identity through change."
@@ -2993,12 +2993,144 @@ const QUIZZES = {
     "q": "What is the difference between hominisation and humanisation?",
     "o": [
      "Hominisation is the biological process; humanisation, the cultural process.",
-     "They are the same.",
-     "Humanisation is biological.",
-     "There is no difference."
+     "None: they are two names for the same biological process.",
+     "Hominisation is the cultural process; humanisation, the biological process.",
+     "Hominisation happens to each person; humanisation, to the species."
     ],
     "a": 0,
     "fb": "Hominisation is biological and humanisation is cultural."
+   },
+   {
+    "q": "Three people explain where they get what they say about the human being. One: ‘God has revealed it.’ Another: ‘This argument supports it.’ Another: ‘It has been checked by observation.’ Which views are they, in order?",
+    "o": [
+     "Religious, scientific and philosophical.",
+     "Religious, philosophical and scientific.",
+     "Philosophical, religious and scientific.",
+     "Scientific, philosophical and religious."
+    ],
+    "a": 1,
+    "fb": "The religious view rests on faith and a revelation; the philosophical, on reason and arguments; the scientific, on observation and experiment."
+   },
+   {
+    "q": "You fail an exam and think: ‘The mark no longer depends on me; how I react does.’ Which Stoic idea is this?",
+    "o": [
+     "Eternal recurrence.",
+     "Divine grace.",
+     "The will to power.",
+     "Inner freedom."
+    ],
+    "a": 3,
+    "fb": "For the Stoics, only what depends on us matters: what we think and how we react. Nobody can take that away from us."
+   },
+   {
+    "q": "What does Luther defend with the expression sola fide?",
+    "o": [
+     "That faith saves us, not good works or the Church.",
+     "That faith and reason always arrive at the same truth.",
+     "That only the Church can read and explain the Bible.",
+     "That human beings save themselves, without God’s help."
+    ],
+    "a": 0,
+    "fb": "Sola fide means ‘faith alone’. For Luther, each believer stands alone before God and reads the Bible for himself or herself."
+   },
+   {
+    "q": "For Pico della Mirandola, human beings are ‘in the middle’. What does he mean?",
+    "o": [
+     "That we live at the centre of the universe and everything revolves around us.",
+     "That we must avoid extremes, as Aristotle teaches.",
+     "That we can rise towards the divine or sink towards the animal.",
+     "That we are half body and half soul, in equal parts."
+    ],
+    "a": 2,
+    "fb": "For Pico we are not born ready-made: we choose what we become. That is where humanism sees human dignity."
+   },
+   {
+    "q": "According to Spinoza, why do we believe that we freely choose what we want?",
+    "o": [
+     "Because our soul lies outside the laws of nature.",
+     "Because we know our desires, but not their causes.",
+     "Because duty requires us to suppose that we are free.",
+     "Because God created us free so as to be able to judge us later."
+    ],
+    "a": 1,
+    "fb": "This is Spinoza’s determinism: we know what we want, but not why we want it, and so we believe we are free."
+   },
+   {
+    "q": "When is a person free, according to Spinoza?",
+    "o": [
+     "When they understand through reason the causes of what they feel.",
+     "When they do at every moment what they most feel like doing.",
+     "When they choose without any cause influencing their decision.",
+     "When they break with the values they have received from others."
+    ],
+    "a": 0,
+    "fb": "Whoever understands why they feel what they feel stops suffering it and begins to act for themselves. For Spinoza, choosing without causes is impossible."
+   },
+   {
+    "q": "Why is Comte’s positivism not the same as atheism?",
+    "o": [
+     "Because it accepts revelation where science cannot reach.",
+     "Because it proves with experiments that God exists.",
+     "Because it studies only society, not nature.",
+     "Because it leaves out the question of God, without answering it."
+    ],
+    "a": 3,
+    "fb": "For the positivist, that question cannot be tested. The atheist, by contrast, does answer it: he or she says that God does not exist."
+   },
+   {
+    "q": "Someone says: ‘There have always been rich and poor; it is natural and cannot be changed.’ What would Marx call this idea?",
+    "o": [
+     "Alienation.",
+     "Ideology.",
+     "Nihilism.",
+     "Pantheism."
+    ],
+    "a": 1,
+    "fb": "Ideology presents oppression as something natural that cannot be changed. For Marx, it comes from the way society is organised."
+   },
+   {
+    "q": "What does it mean that, for Freud, the ego is not master in its own house?",
+    "o": [
+     "That society decides for us where and how we live.",
+     "That the body is a machine that the mind cannot move.",
+     "That we are moved by desires we are not aware of.",
+     "That God knows our thoughts better than we do."
+    ],
+    "a": 2,
+    "fb": "For Freud, most of the mind is the unconscious. Neither consciousness nor reason is the centre any more, as they were for Descartes."
+   },
+   {
+    "q": "Freud calls religion an ‘illusion’. What does he mean by that word?",
+    "o": [
+     "That it is an error that science has already refuted.",
+     "That the powerful invented it in order to rule better.",
+     "That it is a dream that is repeated among all peoples.",
+     "That it arises from the desire to feel protected."
+    ],
+    "a": 3,
+    "fb": "Illusion is not the same as error: the word says where the belief comes from, not whether it is false."
+   },
+   {
+    "q": "What is wrong with the sentence ‘the species mutated because it needed to’?",
+    "o": [
+     "Mutations happen at random, not out of need.",
+     "Species do not change: they have always been the same.",
+     "Mutations always do harm, they never help.",
+     "Traits are not inherited: they are acquired through use."
+    ],
+    "a": 0,
+    "fb": "Mutation is chance. What is not chance is natural selection: changes that help to live and to have offspring spread more."
+   },
+   {
+    "q": "‘In nature the strongest wins; so it is just that the strongest should rule.’ What error is there here?",
+    "o": [
+     "It confuses what is inherited with what is learnt.",
+     "It judges other cultures from one’s own.",
+     "It goes from what is to what ought to be.",
+     "It believes that animals can decide as we do."
+    ],
+    "a": 2,
+    "fb": "That something is natural is not enough to make it good. This is usually called the naturalistic fallacy, and social Darwinism falls into it."
    }
   ]
  },
@@ -3009,10 +3141,10 @@ const QUIZZES = {
    {
     "q": "Rationalism holds that the main source of knowledge is…",
     "o": [
-     "sensory experience.",
-     "reason, and there are even innate ideas.",
-     "tradition.",
-     "religious revelation."
+     "the experience that the senses give us.",
+     "reason, which also has innate ideas.",
+     "the tradition we receive from our elders.",
+     "the revelation recorded in the sacred texts."
     ],
     "a": 1,
     "fb": "Rationalism (Descartes): reason is the main source and innate ideas exist."
@@ -3021,9 +3153,9 @@ const QUIZZES = {
     "q": "According to empiricism, the mind at birth is…",
     "o": [
      "a ‘tabula rasa’ that experience gradually fills.",
-     "a store of innate ideas.",
-     "incapable of knowing anything.",
-     "identical to that of animals."
+     "a store of innate ideas that we must gradually remember.",
+     "unable to know anything until it learns to reason.",
+     "identical to that of animals, which have only instincts."
     ],
     "a": 0,
     "fb": "Empiricism (Locke, Hume): tabula rasa; all knowledge comes from experience."
@@ -3031,10 +3163,10 @@ const QUIZZES = {
    {
     "q": "What did Kant (criticism) propose in response to rationalism and empiricism?",
     "o": [
-     "To reject both entirely.",
-     "That only experience counts.",
-     "A synthesis: we know using the data of experience and the structures of reason.",
-     "That only pure reason counts."
+     "Rejecting both completely and going back to faith.",
+     "That only experience counts: reason contributes nothing of its own.",
+     "A synthesis: experience gives the data and reason orders them.",
+     "That only pure reason counts, because the senses always deceive us."
     ],
     "a": 2,
     "fb": "Kant: the matter of knowledge comes from experience; the form is supplied by the subject."
@@ -3042,10 +3174,10 @@ const QUIZZES = {
    {
     "q": "What are ‘innate ideas’?",
     "o": [
-     "Ideas learnt at school.",
-     "Ideas that reason would possess from birth; empiricism denies them.",
-     "Ideas that are always false.",
-     "Ideas that come from the senses."
+     "Ideas learnt in the first years of school.",
+     "Ideas that reason would already have at birth.",
+     "False ideas that experience ends up correcting.",
+     "Ideas that reach us through the senses."
     ],
     "a": 1,
     "fb": "Innate ideas: defended by rationalism, denied by empiricism."
@@ -3053,10 +3185,10 @@ const QUIZZES = {
    {
     "q": "What characterises ‘post-truth’?",
     "o": [
-     "That facts weigh more than emotions.",
-     "That emotions and personal beliefs weigh more than facts in forming opinion.",
-     "That lying no longer exists.",
-     "That science is always right."
+     "That facts weigh more than emotions and beliefs.",
+     "That emotions and beliefs weigh more than facts.",
+     "That lies no longer exist, because everything can be checked.",
+     "That science is always right and nobody dares to question it."
     ],
     "a": 1,
     "fb": "Post-truth: emotions and beliefs weigh more than objective facts."
@@ -3064,10 +3196,10 @@ const QUIZZES = {
    {
     "q": "Truth as ‘correspondence’ says that what is true is…",
     "o": [
-     "what fits with what I already know.",
-     "what corresponds to reality, to the facts.",
-     "what the majority believes.",
-     "what makes me feel good."
+     "what fits with what I already knew.",
+     "what corresponds to the facts.",
+     "what most people believe.",
+     "what proves useful when put into practice."
     ],
     "a": 1,
     "fb": "Truth as correspondence: agreement between what is stated and reality."
@@ -3075,10 +3207,10 @@ const QUIZZES = {
    {
     "q": "In science, a hypothesis is…",
     "o": [
-     "a law that has already been proved.",
-     "a provisional answer to a problem, which must be possible to test.",
-     "an unimportant opinion.",
-     "a revealed truth."
+     "a law already proved that nobody can dispute.",
+     "a provisional answer that must be possible to test.",
+     "a personal opinion that does not need to be tested.",
+     "a truth that is accepted because an authority says it."
     ],
     "a": 1,
     "fb": "Hypothesis: a provisional answer that is tested against experience."
@@ -3086,10 +3218,10 @@ const QUIZZES = {
    {
     "q": "According to Popper, a theory is scientific if…",
     "o": [
-     "nobody can dispute it.",
-     "it can be put to the test and, in principle, refuted (falsified).",
-     "many scientists believe it.",
-     "it is very old."
+     "it is so well proved that nobody can dispute it.",
+     "it can be put to the test and could be refuted.",
+     "almost all the scientists of its time accept it.",
+     "it explains anything that can happen."
     ],
     "a": 1,
     "fb": "Criterion of falsification (Popper): what is scientific must be able to be put to the test and, in principle, refuted."
@@ -3098,9 +3230,9 @@ const QUIZZES = {
     "q": "What is confirmation bias?",
     "o": [
      "The tendency to look for and believe what confirms our ideas.",
-     "Accepting any piece of data.",
-     "Doubting everything.",
-     "Changing one’s mind often."
+     "Accepting any piece of data, wherever it comes from.",
+     "Doubting everything, even what is well proved.",
+     "Changing one’s mind every time a new piece of contrary data appears."
     ],
     "a": 0,
     "fb": "Confirmation bias reinforces what we already believe."
@@ -3230,10 +3362,10 @@ const QUIZZES = {
    {
     "q": "The ‘mind–body problem’ asks about…",
     "o": [
-     "how to look after the body.",
+     "how to look after the body so that the mind works better.",
      "the relationship between the physical (brain) and the mental (consciousness).",
-     "the origin of the universe.",
-     "the existence of God."
+     "which part of the brain is in charge of each movement of the body.",
+     "whether the human body comes from that of other animals."
     ],
     "a": 1,
     "fb": "It is the question of how the material and the mental are related."
@@ -3241,10 +3373,10 @@ const QUIZZES = {
    {
     "q": "Dualism holds that the human being is…",
     "o": [
-     "only body.",
-     "two distinct realities: body (material) and mind/soul (immaterial).",
-     "only mind.",
-     "a machine."
+     "only body: what we call mind is activity of the brain.",
+     "two distinct realities: the body and the mind or soul.",
+     "only mind: the body is an appearance that it produces.",
+     "a machine, with nothing inside that thinks or feels."
     ],
     "a": 1,
     "fb": "Dualism (Plato, Descartes): body and soul/mind are distinct realities."
@@ -3252,10 +3384,10 @@ const QUIZZES = {
    {
     "q": "For Descartes, the mind is…",
     "o": [
-     "a part of the body.",
-     "‘res cogitans’, a thinking thing, distinct from the body (res extensa).",
-     "an illusion.",
-     "simply the brain."
+     "just another part of the body, like the heart or the lungs.",
+     "a thinking thing (res cogitans), distinct from the body.",
+     "an illusion: when we look for it, only separate perceptions appear.",
+     "the form of the body, which dies when the body dies."
     ],
     "a": 1,
     "fb": "Descartes distinguishes the res cogitans (mind) from the res extensa (body)."
@@ -3263,10 +3395,10 @@ const QUIZZES = {
    {
     "q": "Materialist monism asserts that…",
     "o": [
-     "only the soul exists.",
+     "only the soul exists; the body is an appearance of it.",
      "only matter exists; the mind is the activity of the brain.",
-     "mind and body are separate worlds.",
-     "nothing exists."
+     "mind and body are two separate worlds that never touch.",
+     "matter exists, but the mind can go on living without it."
     ],
     "a": 1,
     "fb": "For materialism there is no separate soul: the mental is brain activity."
@@ -3274,10 +3406,10 @@ const QUIZZES = {
    {
     "q": "The expression ‘the ghost in the machine’ (Ryle) criticises…",
     "o": [
-     "materialism.",
+     "modern materialism.",
      "mind–body dualism.",
-     "science.",
-     "empiricism."
+     "trust in science.",
+     "Locke’s empiricism."
     ],
     "a": 1,
     "fb": "Ryle ridicules dualism: there is no immaterial ‘I’ piloting the body."
@@ -3286,9 +3418,9 @@ const QUIZZES = {
     "q": "For Aristotle, the human being is…",
     "o": [
      "a rational and political animal (zoon politikon).",
-     "a soul fallen into the body.",
-     "a thinking machine.",
-     "pure will."
+     "a soul fallen into a body that is its prison.",
+     "a machine that thinks and obeys its instincts.",
+     "a will that creates its own values."
     ],
     "a": 0,
     "fb": "Aristotle: a rational animal who fulfils himself only in community (political animal)."
@@ -3296,10 +3428,10 @@ const QUIZZES = {
    {
     "q": "‘Existence precedes essence’ is the thesis of…",
     "o": [
-     "Plato.",
+     "Plato’s idealism.",
      "Sartre’s existentialism.",
-     "Descartes.",
-     "Christianity."
+     "Descartes’s rationalism.",
+     "Saint Augustine’s Christianity."
     ],
     "a": 1,
     "fb": "Sartre: there is no fixed human nature; we make ourselves through our choices."
@@ -3307,10 +3439,10 @@ const QUIZZES = {
    {
     "q": "For Marx, what defines the human being is…",
     "o": [
-     "the immortal soul.",
-     "work and social relations (social being).",
-     "pure reason.",
-     "instincts."
+     "the immortal soul that God has given it.",
+     "work and social relations.",
+     "pure reason, the same in every age.",
+     "the instincts it cannot control."
     ],
     "a": 1,
     "fb": "Marx: we are social beings defined by work and the relations of production."
@@ -3318,7 +3450,7 @@ const QUIZZES = {
    {
     "q": "‘One is not born, but rather becomes, a woman’ is a phrase by…",
     "o": [
-     "Nietzsche.",
+     "Friedrich Nietzsche.",
      "Simone de Beauvoir.",
      "Kant.",
      "Aristotle."
@@ -3329,10 +3461,10 @@ const QUIZZES = {
    {
     "q": "The ‘ship of Theseus’ illustrates the problem of…",
     "o": [
-     "the existence of God.",
+     "the existence of God and his relation to the world.",
      "personal identity through change.",
-     "the origin of language.",
-     "freedom."
+     "the origin of language in the human species.",
+     "freedom in the face of laws that we have not chosen."
     ],
     "a": 1,
     "fb": "If all the parts change, is it still the same? It is the problem of identity."
@@ -9664,6 +9796,61 @@ const QUIZZES = {
     ],
     "a": 3,
     "fb": "Courage is the mean between cowardice (deficiency) and recklessness (excess)."
+   },
+   {
+    "q": "What question does Nietzsche ask about morality?",
+    "o": [
+     "Which rule everyone could want as a universal law.",
+     "Which action gives the most happiness to the most people.",
+     "Where values come from and whom they benefit.",
+     "What the mean between two extremes is in each case."
+    ],
+    "a": 2,
+    "fb": "He does not propose another rule: he suspects the morality we have received and investigates its origin. That is why he is called a ‘master of suspicion’."
+   },
+   {
+    "q": "In the master morality that Nietzsche describes, what does ‘bad’ mean?",
+    "o": [
+     "What disobeys a divine command.",
+     "What is low, weak, not like them.",
+     "What harms an innocent person.",
+     "What nobody could want as a universal law."
+    ],
+    "a": 1,
+    "fb": "The masters call ‘good’ what they themselves are. ‘Bad’ is only the opposite, and comes afterwards, almost in passing."
+   },
+   {
+    "q": "Someone fails to get into a team and says: ‘Good. People who compete are bad people.’ Which of Nietzsche’s ideas does this illustrate?",
+    "o": [
+     "The overman, who creates new values by himself.",
+     "The revaluation of values, which says yes to life.",
+     "Master morality, which affirms itself without looking at anyone.",
+     "Resentment, which turns into a moral judgement."
+    ],
+    "a": 3,
+    "fb": "He does not just say that the grapes are sour, like Aesop’s fox: he calls bad those who have what he cannot have."
+   },
+   {
+    "q": "What does Nietzsche mean by ‘God is dead’?",
+    "o": [
+     "That the faith that upheld values has lost its strength.",
+     "That he has proved with arguments that God does not exist.",
+     "That the Church of his time no longer has any priests.",
+     "That we can now do anything without thinking of anyone."
+    ],
+    "a": 0,
+    "fb": "It is not a proof about the existence of God. It is about what happens to values when the faith that upheld them disappears."
+   },
+   {
+    "q": "What is nihilism for Nietzsche?",
+    "o": [
+     "The goal that every free person must reach.",
+     "The morality of the masters of Antiquity.",
+     "A crisis we must go through in order to create values.",
+     "An error of logic that is corrected with good arguments."
+    ],
+    "a": 2,
+    "fb": "In nihilism nothing seems to be worth anything. For Nietzsche it is a crisis, not a destiny: the way out is to create values that say ‘yes’ to life."
    }
   ]
  },
