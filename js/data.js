@@ -1811,7 +1811,7 @@ const QUIZZES = {
    {
     "q": "What does Will Kymlicka distinguish in order to defend different rights for each case?",
     "o": [
-     "Ancient cultures and modern ones.",
+     "Ancient cultures and modern cultures.",
      "National minorities and immigrant groups.",
      "Religions and languages.",
      "Cities and the countryside."
@@ -1823,9 +1823,9 @@ const QUIZZES = {
     "q": "What did Susan Moller Okin ask about multiculturalism in 1999?",
     "o": [
      "Whether it was too expensive for States.",
-     "Whether it was bad for women, because recognising a group can protect customs that oppress those who live within it.",
-     "Whether it should apply only to immigrants.",
-     "Whether minority languages should disappear."
+     "Whether it was bad for the women in the recognised groups.",
+     "Whether it should apply only to newly arrived immigrants.",
+     "Whether minority languages should be left to disappear."
     ],
     "a": 1,
     "fb": "Okin pointed out that recognising a group can reinforce customs that oppress its own women."
@@ -1844,9 +1844,9 @@ const QUIZZES = {
    {
     "q": "What makes an emotion different from a mood?",
     "o": [
-     "An emotion is brief, intense and has an object; a mood lasts longer, is diffuse and we do not always know what causes it.",
+     "An emotion has an object; a mood lasts longer and is diffuse.",
      "There is no difference: they are synonyms.",
-     "An emotion lasts for years and a mood for seconds.",
+     "An emotion lasts for years and is diffuse; a mood, only a few seconds.",
      "A mood always has a clear object."
     ],
     "a": 0,
@@ -1866,8 +1866,8 @@ const QUIZZES = {
    {
     "q": "What objection did Walter Cannon raise against James in 1927?",
     "o": [
-     "That all emotions are learnt.",
-     "That very similar bodily changes accompany different emotions, such as fear and anger.",
+     "That emotions are learned: each culture teaches its own.",
+     "That different emotions go with very similar bodily changes.",
      "That only animals have emotions.",
      "That emotions cannot be educated."
     ],
@@ -1878,7 +1878,7 @@ const QUIZZES = {
     "q": "What did Paul Ekman argue after showing photographs of faces to people from many cultures?",
     "o": [
      "That each culture has completely different emotions.",
-     "That there are some universal basic emotions: joy, sadness, fear, anger, disgust and surprise.",
+     "That there are universal basic emotions, such as fear, anger or joy.",
      "That the brain constructs emotions with the concepts of each language.",
      "That faces do not express emotions."
     ],
@@ -1888,7 +1888,7 @@ const QUIZZES = {
    {
     "q": "If emotions contain evaluations, as Martha Nussbaum argues, what follows?",
     "o": [
-     "That they are never wrong.",
+     "That they are never wrong, because nobody can choose what they feel at each moment.",
      "That they can be right or wrong, and they can be corrected and educated.",
      "That they do not depend on what we think.",
      "That only adults have them."
@@ -1916,8 +1916,8 @@ const QUIZZES = {
    {
     "q": "In Loftus and Palmer’s experiment (1974), what changed when the question used ‘smashed’ instead of ‘hit’?",
     "o": [
-     "Nothing: everyone remembered the same thing.",
-     "They estimated a higher speed, and more than twice as many ‘remembered’ broken glass that was not in the video.",
+     "Nothing: everyone remembered the same speed and the same damage.",
+     "They estimated a higher speed and more people ‘remembered’ broken glass.",
      "They completely forgot the video.",
      "They refused to answer."
     ],
@@ -1927,8 +1927,8 @@ const QUIZZES = {
    {
     "q": "What did Frederic Bartlett study with the story ‘The War of the Ghosts’?",
     "o": [
-     "That we remember through schemas: each version came out shorter and closer to what was familiar.",
-     "That Native American stories are impossible to remember.",
+     "That we remember through schemas: we bring the story closer to the familiar.",
+     "That stories from other cultures are impossible to remember.",
      "That memory improves with time.",
      "That English students do not read."
     ],
@@ -1939,9 +1939,9 @@ const QUIZZES = {
     "q": "What does critical realism hold in the face of the failures of perception and memory?",
     "o": [
      "That we cannot know anything.",
-     "That our access to reality is partial and correctable, and external verification is needed.",
+     "That we know reality only in part, and outside checks are needed.",
      "That it is enough for the witness to be very sure.",
-     "That only memory is reliable, not perception."
+     "That perception deceives, but memory keeps the facts exactly as they were."
     ],
     "a": 1,
     "fb": "Other witnesses, documents and instruments: how certain a memory feels does not guarantee that it is accurate."
@@ -1950,9 +1950,9 @@ const QUIZZES = {
     "q": "Why is the expression ‘alternative facts’ an oxymoron?",
     "o": [
      "Because there can be alternative interpretations of a fact, but not alternative facts.",
-     "Because facts do not exist.",
-     "Because a journalist invented it.",
-     "Because all facts are false."
+     "Because facts do not exist: there are only interpretations, and all are equally valid.",
+     "Because a fact stops being a fact when most people do not believe it.",
+     "Because facts belong to science and alternatives belong to politics."
     ],
     "a": 0,
     "fb": "If each group has ‘its own’ facts, the common ground on which to disagree is missing."
@@ -1961,7 +1961,7 @@ const QUIZZES = {
     "q": "What did Herbert Simon warn about information in 1971?",
     "o": [
      "That an abundance of information creates a scarcity of attention.",
-     "That there is never enough information.",
+     "That there is never enough information to make good decisions.",
      "That information is always true.",
      "That the internet would put an end to the press."
     ],
@@ -1971,8 +1971,8 @@ const QUIZZES = {
    {
     "q": "According to Harry Frankfurt, what distinguishes the bullshitter from the liar?",
     "o": [
-     "That the bullshitter always says false things.",
-     "That the bullshitter is indifferent to the truth; the liar still takes it into account in order to hide it.",
+     "That the bullshitter always says false things; the liar, only sometimes.",
+     "That the bullshitter does not care about the truth; the liar hides it.",
      "That the liar is more dangerous.",
      "That the bullshitter does not speak in public."
     ],
@@ -1983,7 +1983,7 @@ const QUIZZES = {
     "q": "What is the difference between a filter bubble and an echo chamber?",
     "o": [
      "We build the bubble ourselves; the echo chamber is built by an algorithm.",
-     "The bubble is put around us by an algorithm and we do not know what it leaves out; we and our group put up the echo chamber.",
+     "The bubble is put there by an algorithm; the echo chamber, by our own group.",
      "They are the same.",
      "The echo chamber only exists on the radio."
     ],
@@ -2027,9 +2027,9 @@ const QUIZZES = {
     "q": "What does the Matilda effect, named by Margaret W. Rossiter in 1993, describe?",
     "o": [
      "That women’s contributions are overlooked or attributed to male colleagues.",
-     "That women receive more prizes than men.",
-     "That young scientists publish more.",
-     "That women prefer not to do research."
+     "That women scientists receive fewer prizes because they publish less than men do.",
+     "That young scientists more often cite the work of their teachers.",
+     "That girls choose science degrees less often for lack of role models."
     ],
     "a": 0,
     "fb": "It is named after the suffragist Matilda Joslyn Gage, who denounced it as early as 1870 in the case of inventions."
@@ -2038,8 +2038,8 @@ const QUIZZES = {
     "q": "What did Moss-Racusin’s experiment (2012) with the CV of ‘John’ and ‘Jennifer’ show?",
     "o": [
      "That both were rated the same.",
-     "That ‘John’ was seen as more competent and offered a higher salary, although the CV was identical.",
-     "That only male staff discriminated.",
+     "That ‘John’ was seen as more competent, with the same CV.",
+     "That only the male professors rated ‘Jennifer’ lower.",
      "That ‘Jennifer’ received more offers."
     ],
     "a": 1,
@@ -2076,8 +2076,8 @@ const QUIZZES = {
    {
     "q": "How does machine learning differ from symbolic AI?",
     "o": [
-     "Machine learning writes the rules by hand.",
-     "Symbolic AI writes the rules by hand; machine learning adjusts its parameters from examples.",
+     "Machine learning uses rules written by hand; symbolic AI learns from examples.",
+     "Symbolic AI uses rules written by hand; machine learning learns from examples.",
      "They are the same thing with two names.",
      "Symbolic AI only plays chess."
     ],
@@ -2087,10 +2087,10 @@ const QUIZZES = {
    {
     "q": "What is weak or narrow AI?",
     "o": [
-     "An AI that works badly.",
-     "A system that solves one specific task, sometimes better than any person.",
-     "An AI capable of any human intellectual task.",
-     "A small robot."
+     "An AI that fails a lot because it was trained on too little data.",
+     "A system that solves one specific task, sometimes better than anyone.",
+     "An AI capable of any human intellectual task, only more slowly.",
+     "A program that only follows orders and never learns from data."
     ],
     "a": 1,
     "fb": "According to most specialists, all the AI that exists is narrow."
@@ -2098,10 +2098,10 @@ const QUIZZES = {
    {
     "q": "What did Vernor Vinge call the ‘technological singularity’ (1993)?",
     "o": [
-     "The point at which, after an intelligence explosion, our forecasts would no longer be of any use.",
-     "The first personal computer.",
-     "A unique programming error.",
-     "The banning of AI."
+     "The point at which an intelligence explosion would rule out any prediction.",
+     "The day when computers reached every home in the world.",
+     "The programming error that would make all systems fail at once.",
+     "The moment when all the countries in the world would finally agree to ban AI."
     ],
     "a": 0,
     "fb": "He started from I. J. Good’s reasoning (1965); Kurzweil gave it a date: around 2045."
@@ -2109,10 +2109,10 @@ const QUIZZES = {
    {
     "q": "What is Nick Bostrom’s example of the AI that makes paper clips meant to illustrate?",
     "o": [
-     "That machines hate humans.",
-     "That the danger would be a very capable AI whose goals did not coincide with ours.",
-     "That paper clips are dangerous.",
-     "That AI will never be able to make anything."
+     "That an intelligent machine would end up hating the humans who created it.",
+     "That the danger would be a very capable AI whose goals are not ours.",
+     "That the factories of the future will produce things nobody needs.",
+     "That an AI will never do a manual task well without human help."
     ],
     "a": 1,
     "fb": "It is the control problem or alignment problem (Superintelligence, 2014)."
@@ -2126,8 +2126,8 @@ const QUIZZES = {
    {
     "q": "What is a cognitive bias?",
     "o": [
-     "An occasional slip.",
-     "A systematic deviation of judgement that almost all of us make in the same direction and under the same conditions.",
+     "An occasional slip, which each person makes in their own way.",
+     "A systematic deviation of judgement, common to almost everyone.",
      "A badly constructed argument.",
      "A mental illness."
     ],
@@ -2159,10 +2159,10 @@ const QUIZZES = {
    {
     "q": "What is the difference between a bias and a fallacy?",
     "o": [
-     "A fallacy is a defect of an argument; a bias, a tendency of the mind that acts before there is any argument.",
+     "A fallacy is a defect in an argument; a bias, a tendency of the mind.",
      "They are the same.",
      "The bias is in the text and the fallacy in whoever reads it.",
-     "A fallacy is always unconscious and a bias, intentional."
+     "A fallacy is always unconscious; a bias, an intentional deception."
     ],
     "a": 0,
     "fb": "In short: the fallacy is in the text; the bias, in whoever writes or reads it."
@@ -2170,10 +2170,10 @@ const QUIZZES = {
    {
     "q": "What did Peter Wason (1960) show with the sequence 2-4-6?",
     "o": [
-     "That almost everyone tried sequences that confirmed their hypothesis and almost no one tried one that could refute it.",
+     "That hardly anyone looked for a series that would disprove their hypothesis.",
      "That nobody can count in twos.",
      "That the rule was ‘even numbers’.",
-     "That mathematics has no biases."
+     "That in mathematics there are no biases: everyone found the rule."
     ],
     "a": 0,
     "fb": "It is confirmation bias. The rule was ‘any increasing sequence’."
@@ -2181,10 +2181,10 @@ const QUIZZES = {
    {
     "q": "What does Gerd Gigerenzer argue about heuristics?",
     "o": [
-     "That they are always irrational.",
-     "That many are rational in their environment: fast and frugal rules that are right as often as a complicated calculation, or more.",
-     "That they must be eliminated completely.",
-     "That only children use them."
+     "That they are always irrational and lead only to mistakes.",
+     "That many, used in their own environment, are rational and get it right.",
+     "That they should be eliminated and replaced with exact calculations.",
+     "That children use them and they are left behind in adulthood."
     ],
     "a": 1,
     "fb": "The problem appears when the shortcut is used outside the ground where it works."
@@ -2198,7 +2198,7 @@ const QUIZZES = {
    {
     "q": "How does Rosalind Hursthouse reply to the objection that virtue ethics does not say what to do?",
     "o": [
-     "That each virtue and each vice already gives a guideline, and that the other theories also need judgement to be applied.",
+     "That each virtue already gives a guideline: be honest, do not be cruel.",
      "That virtue ethics does not have to say what to do.",
      "That it is enough to follow Kant’s imperative.",
      "That we must obey the majority."
@@ -2209,10 +2209,10 @@ const QUIZZES = {
    {
     "q": "What does the situationist objection to virtue ethics claim?",
     "o": [
-     "That virtues change from culture to culture.",
+     "That virtues change from culture to culture, and none is valid for everyone.",
      "That stable character may not exist and that it is the situation that moves us.",
-     "That virtue gives no guidelines.",
-     "That virtues clash with one another."
+     "That virtue gives no clear guidelines for deciding in hard cases.",
+     "That virtues clash with each other and only one of them must be chosen."
     ],
     "a": 1,
     "fb": "It relies on experiments such as Isen and Levin’s coin experiment (1972) or Milgram’s."
@@ -2220,8 +2220,8 @@ const QUIZZES = {
    {
     "q": "How does Martha Nussbaum answer the objection of the cultural relativity of the virtues?",
     "o": [
-     "That all cultures have the same customs.",
-     "That, although the names change, every culture faces the same experiences, and virtue is the right way of facing each of them.",
+     "That all cultures have, deep down, exactly the same customs.",
+     "That the experiences are shared, and virtue is facing them well.",
      "That only the Greek virtues count.",
      "That virtue does not exist."
     ],
@@ -2231,7 +2231,7 @@ const QUIZZES = {
    {
     "q": "What did Alice Isen and Paula Levin find in a 1972 experiment?",
     "o": [
-     "That people who had just found a coin in a telephone box were much more likely to help pick up some dropped papers.",
+     "That finding a coin made people much more likely to help a stranger.",
      "That virtuous people always help, whatever happens.",
      "That nobody helps a stranger.",
      "That money makes people more selfish."
@@ -2256,7 +2256,7 @@ const QUIZZES = {
      "Practical wisdom, courage, justice and temperance.",
      "Faith, hope, charity and prudence.",
      "Wealth, health, fame and power.",
-     "Pleasure, friendship, science and art."
+     "Pleasure, friendship, the sciences and the arts."
     ],
     "a": 0,
     "fb": "Phrónēsis, andreía, dikaiosýnē and sōphrosýnē."
@@ -2276,7 +2276,7 @@ const QUIZZES = {
     "q": "What does William Irvine propose in response to the Stoic division between what I control and what I do not?",
     "o": [
      "A third box: what we partly control.",
-     "Getting rid of the division.",
+     "Getting rid of the whole division.",
      "Controlling everything.",
      "Not worrying about anything."
     ],
@@ -2297,8 +2297,8 @@ const QUIZZES = {
    {
     "q": "What does McCloskey’s judge case (1957) show?",
     "o": [
-     "That the innocent man must be convicted in order to save lives.",
-     "That the norms of duty are limits on what we may do, not goals to be maximised.",
+     "That a judge must convict the innocent if that saves many more lives.",
+     "That the rules of duty are limits, not goals to be maximised.",
      "That judges must obey the crowd.",
      "That justice does not exist."
     ],
@@ -2311,7 +2311,7 @@ const QUIZZES = {
      "We must always maximise everyone’s good.",
      "The difference between doing harm and not preventing it matters.",
      "Only the consequences count.",
-     "There are no permissions to look after one’s own life."
+     "There are no permissions to look after one’s own life or projects."
     ],
     "a": 1,
     "fb": "In addition, there are permissions for one’s own life, and some accept that, in the face of a catastrophe, the limit may give way."
@@ -2321,7 +2321,7 @@ const QUIZZES = {
     "o": [
      "In its consequences, which can be seen from outside.",
      "In the maxim on which it is done: it cannot be seen from outside.",
-     "In the opinion of others.",
+     "In the opinion of others, who approve of it or reject it.",
      "In its turning out well."
     ],
     "a": 1,
@@ -2330,8 +2330,8 @@ const QUIZZES = {
    {
     "q": "What is needed for a problem to be a matter of applied ethics?",
     "o": [
-     "That it appears in the newspaper.",
-     "A reasonable disagreement between informed people acting in good faith, which cannot be settled just by looking at the law.",
+     "That experts discuss it and it is often in the news.",
+     "That there is reasonable disagreement and looking at the law is not enough.",
      "That it is illegal.",
      "That it only affects scientists."
     ],
@@ -2355,7 +2355,7 @@ const QUIZZES = {
      "Act so that human life can go on existing on Earth.",
      "Always act according to one’s own interest.",
      "Obey the law without exception.",
-     "Maximise economic growth."
+     "Maximising growth so as to leave more wealth to those who come after us."
     ],
     "a": 0,
     "fb": "Modern technology can harm those who have not yet been born."
@@ -2374,8 +2374,8 @@ const QUIZZES = {
    {
     "q": "What does Peter Singer (1972) conclude from the case of the child drowning in a pond?",
     "o": [
-     "That we only have duties towards those who are close to us.",
-     "That we should also give part of our money to save distant children, because distance makes no moral difference.",
+     "That we have duties only towards those we can see and touch.",
+     "That we ought to help children who are far away as well.",
      "That clothes matter more than a life.",
      "That poverty is not a moral problem."
     ],
@@ -2402,10 +2402,10 @@ const QUIZZES = {
    {
     "q": "What does the homeland name?",
     "o": [
-     "An institution of the State.",
+     "The set of institutions that govern a population.",
      "The emotional bond with a community, the sense of belonging to a place.",
-     "A territory on the map.",
-     "A fundamental law."
+     "A territory on the map, with borders recognised by other States.",
+     "The fundamental law that recognises everyone’s rights."
     ],
     "a": 1,
     "fb": "It is the emotional plane, distinct from the legal, the territorial and the cultural."
@@ -2425,7 +2425,7 @@ const QUIZZES = {
     "q": "What does the case of Basque culture on both sides of the Franco-Spanish border show?",
     "o": [
      "That cultural boundaries and political ones need not go together.",
-     "That every nation already has its own State.",
+     "That every nation ends up having its own State, with its own borders.",
      "That borders always follow languages.",
      "That Basque culture does not exist in France."
     ],
@@ -2446,10 +2446,10 @@ const QUIZZES = {
    {
     "q": "What does ‘majority rule with minority rights’ mean?",
     "o": [
-     "That the minority governs.",
+     "That small groups take turns governing with large ones.",
      "That the winner governs, but without crushing the loser.",
-     "That the majority can decide anything.",
-     "That there is no voting."
+     "That the majority can decide anything at all if it wins the elections.",
+     "That nothing is decided until everyone agrees."
     ],
     "a": 1,
     "fb": "It is one of the features that distinguish a liberal democracy."
@@ -2480,12 +2480,12 @@ const QUIZZES = {
     "q": "What does Article 1 of the Universal Declaration of Human Rights proclaim?",
     "o": [
      "That we are all born free and equal in dignity and rights.",
-     "The right to work.",
-     "The prohibition of war.",
-     "The sovereignty of each State."
+     "That everyone has the right to work and to fair pay.",
+     "That States give up waging war for ever.",
+     "That each State is sovereign to decide which rights it recognises."
     ],
     "a": 0,
-    "fb": "Article 2 forbids discrimination."
+    "fb": "This is how article 1 begins: all human beings are born free and equal in dignity and rights. Work and fair pay are in article 23."
    },
    {
     "q": "What do Articles 22 to 27 of the Declaration set out?",
@@ -2502,20 +2502,20 @@ const QUIZZES = {
     "q": "Why does the 1948 Declaration not legally bind States on its own?",
     "o": [
      "Because it is a resolution of the General Assembly, not a treaty.",
-     "Because nobody voted for it.",
-     "Because it expired in 1966.",
-     "Because it is only valid in Europe."
+     "Because several countries voted against it and it was never passed.",
+     "Because it ceased to apply when the 1966 covenants were passed.",
+     "Because it is valid only in the European countries that drafted it."
     ],
     "a": 0,
-    "fb": "The Declaration inspires and the covenants bind."
+    "fb": "The Assembly’s resolutions recommend; treaties bind the States that ratify them. That is why the 1966 covenants were adopted."
    },
    {
     "q": "What was adopted in 1966 so that rights would bind the States that ratify them?",
     "o": [
-     "A new Universal Declaration.",
-     "Two covenants: one on civil and political rights and another on economic, social and cultural rights.",
-     "A world constitution.",
-     "A European court."
+     "A new Universal Declaration that annulled and replaced the one of 1948.",
+     "Two covenants: one civil and political; the other economic, social and cultural.",
+     "A world constitution that stands above those of each country.",
+     "A court that tries States which do not respect the Declaration."
     ],
     "a": 1,
     "fb": "The covenants are indeed treaties."
@@ -2535,7 +2535,7 @@ const QUIZZES = {
     "q": "What did the Vienna Conference reaffirm in 1993?",
     "o": [
      "That rights are universal, even if they must be applied with attention to each context.",
-     "That each State chooses its own rights.",
+     "That each State may choose which rights to respect, according to its culture and religion.",
      "That the 1948 Declaration was annulled.",
      "That only civil rights count."
     ],
@@ -2545,8 +2545,8 @@ const QUIZZES = {
    {
     "q": "What philosophical question lies beneath the debate on the universality of rights?",
     "o": [
-     "On what rights are founded, and whether anything can bind everyone without a shared foundation.",
-     "How many articles a declaration should have.",
+     "What rights are grounded on, so that they can bind everyone.",
+     "How many articles a declaration must have to be complete.",
      "Which language is the official one at the UN.",
      "Who won the Second World War."
     ],
@@ -2558,7 +2558,7 @@ const QUIZZES = {
     "o": [
      "So-called Asian values and the sovereignty of each State against a common list.",
      "Reading rights according to Islamic law.",
-     "The universality of rights without qualification.",
+     "The universality of rights, without qualifications and above any culture whatsoever.",
      "The abolition of the death penalty."
     ],
     "a": 0,
@@ -2567,10 +2567,10 @@ const QUIZZES = {
    {
     "q": "What are social movements?",
     "o": [
-     "Political parties with seats in parliament.",
-     "People organising outside the institutions in order to change laws and customs.",
-     "Government departments.",
-     "Non-profit companies."
+     "Political parties with seats in parliament that put forward new laws.",
+     "People who come together outside the institutions to change laws and customs.",
+     "Government departments that listen to the complaints of citizens.",
+     "Non-profit companies that provide services to people in need."
     ],
     "a": 1,
     "fb": "Suffragism, civil rights, environmentalism, feminism, the labour movement."
@@ -2578,10 +2578,10 @@ const QUIZZES = {
    {
     "q": "What features does civil disobedience have?",
     "o": [
-     "It is secret, violent and seeks personal gain.",
+     "It is secret, violent and seeks the personal gain of the one who disobeys.",
      "It is public, non-violent and deliberate, and whoever practises it accepts the penalty.",
-     "Only governments practise it.",
-     "It consists of not voting."
+     "It is a government’s refusal to honour the treaties it has signed.",
+     "It consists in not voting and not taking part in political life."
     ],
     "a": 1,
     "fb": "It seeks to appeal to the conscience of the majority in order to change a law regarded as unjust."
@@ -2600,8 +2600,8 @@ const QUIZZES = {
    {
     "q": "What distinguishes civil disobedience from ordinary crime?",
     "o": [
-     "That it seeks neither personal gain nor concealment, but to change a rule by appealing to shared principles.",
-     "That it has no consequences.",
+     "That it does not seek personal gain, but to change a rule.",
+     "That it has no consequences: the law does not punish those who protest.",
      "That it always succeeds.",
      "That only young people do it."
     ],
@@ -2629,7 +2629,7 @@ const QUIZZES = {
     "q": "What is aesthetics concerned with?",
     "o": [
      "Making works of art.",
-     "Teaching painting techniques.",
+     "Teaching the techniques of painting, sculpture and music.",
      "Reflecting on beauty, art and aesthetic experience.",
      "Valuing the price of works."
     ],
@@ -2651,9 +2651,9 @@ const QUIZZES = {
     "q": "What distinguishes the beautiful from the merely pleasant?",
     "o": [
      "The beautiful satisfies an appetite; the pleasant does not.",
-     "The beautiful is contemplated for its own sake and does not satisfy a desire; the pleasant satisfies an appetite.",
+     "The beautiful pleases without sating a desire; the pleasant satisfies an appetite.",
      "There is no difference.",
-     "The pleasant is always more valuable."
+     "The pleasant is worth more, because everyone likes it; the beautiful, only some do."
     ],
     "a": 1,
     "fb": "An ice cream is pleasant (it satisfies a desire); the beautiful pleases without satisfying any."
@@ -2672,7 +2672,7 @@ const QUIZZES = {
    {
     "q": "For Kant, the aesthetic judgement is ‘disinterested’. What does that mean?",
     "o": [
-     "That we do not care about the work at all.",
+     "That we do not care about the work at all: we look at it out of obligation.",
      "That we contemplate the thing without wanting to possess or use it.",
      "That it is boring.",
      "That it arouses no emotion."
@@ -2686,7 +2686,7 @@ const QUIZZES = {
      "Beauty is proved with rules, like a theorem.",
      "I claim that others should find it beautiful, but I cannot prove it with rules.",
      "Only my personal taste counts.",
-     "Beauty depends only on fashion."
+     "Beauty depends on fashion: each era imposes its tastes on everyone."
     ],
     "a": 1,
     "fb": "We expect agreement, but beauty is not proved with concepts or rules."
@@ -2705,10 +2705,10 @@ const QUIZZES = {
    {
     "q": "According to the institutional theory (Danto, Dickie), something is art because…",
     "o": [
-     "It imitates reality well.",
-     "It is beautiful and well made.",
+     "It imitates reality so well that it seems true.",
+     "It is beautiful, well made and took its author years of craft.",
      "The ‘art world’ (museums, criticism, history) recognises it as art.",
-     "It expresses the author’s emotion."
+     "It sincerely expresses the emotion its author felt."
     ],
     "a": 2,
     "fb": "It explains works such as the ready-made; its risk: ‘art = whatever the experts say’."
@@ -2716,8 +2716,8 @@ const QUIZZES = {
    {
     "q": "Why does Plato distrust art?",
     "o": [
-     "Because it is too expensive.",
-     "Because, by imitating the sensible world (already a copy of the Forms), it is a copy of a copy and leads away from the truth.",
+     "Because it is an expensive luxury that only the rich enjoy.",
+     "Because it is a copy of a copy and takes us away from the truth.",
      "Because nobody likes it.",
      "Because it belongs only to the gods."
     ],
@@ -2727,10 +2727,10 @@ const QUIZZES = {
    {
     "q": "What is catharsis in Aristotle?",
     "o": [
-     "The condemnation of the poets.",
-     "The perfect copy of reality.",
-     "The purification or release of emotions (pity and fear) that tragedy produces.",
-     "The price of a work."
+     "The condemnation of the poets, who must leave the city.",
+     "The perfect copy of reality, which deceives the person looking at it.",
+     "The release of pity and fear that tragedy brings about.",
+     "The calm contemplation of a work, without feeling anything."
     ],
     "a": 2,
     "fb": "On seeing pain and fear on stage, the spectator releases them and is purified."
@@ -2738,10 +2738,10 @@ const QUIZZES = {
    {
     "q": "Hegel’s thesis on the ‘end’ or ‘death’ of art means that…",
     "o": [
-     "Art is going to disappear altogether.",
-     "Art ceases to be the main way of expressing truth (religion and philosophy are).",
-     "Modern art is bad.",
-     "There will be no more artists."
+     "Art is going to disappear altogether and nobody will create works again.",
+     "Art ceases to be the main way of expressing truth.",
+     "Modern art is worse than ancient art, because it has lost beauty.",
+     "Art makes sense only when it commemorates the dead."
     ],
     "a": 1,
     "fb": "Not that it disappears, but that it loses its central role."
@@ -2749,8 +2749,8 @@ const QUIZZES = {
    {
     "q": "According to Walter Benjamin, when a work can be mass-reproduced (photo, film, digital)…",
     "o": [
-     "It gains its ‘aura’.",
-     "It loses its ‘aura’ (its uniqueness) but becomes accessible to the masses.",
+     "It gains a new ‘aura’, because each copy is unique.",
+     "It loses its ‘aura’ but reaches many more people.",
      "It always becomes more expensive.",
      "It stops being an image."
     ],
@@ -2760,9 +2760,9 @@ const QUIZZES = {
    {
     "q": "Duchamp’s ‘ready-made’ (a signed urinal put on display) showed that…",
     "o": [
-     "Art needs a great deal of technique.",
+     "Art needs a technique that only the great masters possess.",
      "Art is defined by beauty.",
-     "Art is no longer defined by skill, beauty or imitation: it becomes a question and a gesture.",
+     "Art is no longer defined by beauty or by skill.",
      "Imitation is the essence of art."
     ],
     "a": 2,
@@ -2771,10 +2771,10 @@ const QUIZZES = {
    {
     "q": "In the debate between ethics and aesthetics, ‘autonomism’ (‘art for art’s sake’) holds that…",
     "o": [
-     "The morality of a work determines its artistic value.",
+     "The morality of a work decides what its true artistic value is.",
      "Art has its own rules, independent of morality.",
-     "All art must be propaganda.",
-     "Art has no value at all."
+     "Art must convey the political ideas of its author.",
+     "Art is valuable insofar as it educates citizens."
     ],
     "a": 1,
     "fb": "As opposed to moralism, which does make artistic value depend on morality."
@@ -2800,8 +2800,8 @@ const QUIZZES = {
     "q": "What does the shift ‘from myth to logos’ mean?",
     "o": [
      "Replacing reason with the poets’ stories.",
-     "Explaining the world by the capricious will of the gods.",
-     "Moving from explaining the world by the gods to explaining it by natural causes and reasons.",
+     "Explaining the world by means of the capricious will of the gods.",
+     "Moving from explaining the world with gods to explaining it with reasons.",
      "Giving up asking questions."
     ],
     "a": 2,
@@ -2821,7 +2821,7 @@ const QUIZZES = {
    {
     "q": "For the first philosophers, what is the physis?",
     "o": [
-     "The law of the city.",
+     "The law that the citizens agree on for their city.",
      "Nature as an ordered whole (a cosmos).",
      "A creator god.",
      "The opinion of the majority."
@@ -2833,9 +2833,9 @@ const QUIZZES = {
     "q": "What were the first philosophers looking for with the ‘arkhé’?",
     "o": [
      "The first principle or origin from which all things come.",
-     "The first written law.",
-     "The name of the first god.",
-     "The end of the world."
+     "The first written law that the Greek cities had.",
+     "The name of the god who created the world out of nothing.",
+     "The date when the world we know will end."
     ],
     "a": 0,
     "fb": "Arkhé: at once the origin, the permanent substrate and the cause of the changes in things."
@@ -2866,8 +2866,8 @@ const QUIZZES = {
     "q": "How does philosophy differ from the sciences?",
     "o": [
      "Philosophy uses experiments and the sciences do not.",
-     "Philosophy studies specific areas and the sciences the whole.",
-     "Philosophy asks about the whole and about the presuppositions that the sciences take for granted.",
+     "Philosophy studies specific areas, and the sciences study the whole.",
+     "Philosophy thinks about the whole and what the sciences take for granted.",
      "There is no difference."
     ],
     "a": 2,
@@ -2877,9 +2877,9 @@ const QUIZZES = {
     "q": "What is wonder for the birth of philosophy?",
     "o": [
      "The ability to be struck by what seems obvious and to ask why.",
-     "Fear of the gods.",
-     "Lack of interest.",
-     "Blind obedience."
+     "The fear of the gods, which led people to obey without asking questions.",
+     "Admiration for the wise, who have already explained everything.",
+     "The surprise caused by inventions and new machines."
     ],
     "a": 0,
     "fb": "Plato and Aristotle point to wonder as the origin of philosophising."
@@ -2888,9 +2888,9 @@ const QUIZZES = {
     "q": "What distinguishes a philosophical question from a scientific one?",
     "o": [
      "A philosophical one is not closed by a single piece of data and admits reasons for and against.",
-     "A philosophical one is settled by an experiment.",
-     "There is no difference.",
-     "A scientific one admits no reasons."
+     "The philosophical one is settled by an experiment; the scientific one, by reasoning.",
+     "The philosophical one is a matter of taste; the scientific one, of opinion.",
+     "The scientific one admits no reasons; the philosophical one only asks for belief."
     ],
     "a": 0,
     "fb": "Philosophical questions seek ultimate foundations and admit rational debate."
@@ -3246,10 +3246,10 @@ const QUIZZES = {
    {
     "q": "What is an argument?",
     "o": [
-     "An unjustified opinion.",
+     "An opinion that is defended forcefully, but without giving reasons.",
      "A set of reasons (premises) that support a conclusion.",
-     "A rhetorical question.",
-     "Any example."
+     "A question that is asked without expecting an answer.",
+     "An example that helps us remember an explanation better."
     ],
     "a": 1,
     "fb": "To argue is to give reasons (premises) in favour of a conclusion."
@@ -3290,10 +3290,10 @@ const QUIZZES = {
    {
     "q": "A fallacy is…",
     "o": [
-     "a true argument.",
+     "a valid argument that arrives at a false idea.",
      "a piece of reasoning that seems valid but is not.",
-     "an exact science.",
-     "an open question."
+     "a lie that is told in order to do harm.",
+     "an open question that does not yet have an answer."
     ],
     "a": 1,
     "fb": "A fallacy convinces without truly justifying."
@@ -3301,10 +3301,10 @@ const QUIZZES = {
    {
     "q": "Socrates’ ‘maieutics’ consists of…",
     "o": [
-     "imposing the truth on the student.",
+     "explaining the truth to the pupil so that they learn it by heart.",
      "asking questions so that the other person discovers the truth for themselves.",
-     "memorising answers.",
-     "writing long speeches."
+     "repeating the teacher’s answers until they are well known.",
+     "persuading the audience with a long and moving speech."
     ],
     "a": 1,
     "fb": "Maieutics: ‘giving birth’ to ideas through dialogue and questions."
@@ -3312,10 +3312,10 @@ const QUIZZES = {
    {
     "q": "What distinguishes logos from myth?",
     "o": [
-     "Logos is accepted without discussion.",
+     "The logos comes from tradition; myth is invented by each person.",
      "Logos argues and is put to the test; myth is accepted without discussion.",
-     "Myth uses reason.",
-     "There is no difference."
+     "Myth gives reasons and proofs; the logos tells stories of gods and heroes.",
+     "Only the form: myth is in verse and the logos in prose."
     ],
     "a": 1,
     "fb": "From myth to logos: explaining with reasons and not by the will of the gods."
@@ -3345,10 +3345,10 @@ const QUIZZES = {
    {
     "q": "How do philosophy and science differ?",
     "o": [
-     "Philosophy does experiments and science does not.",
-     "Science studies specific areas with the experimental method; philosophy asks about the whole and about meaning.",
-     "They are the same.",
-     "Science does not use reason."
+     "Philosophy carries out experiments; science only reasons about concepts.",
+     "Science studies particular areas; philosophy, the whole and its meaning.",
+     "Science seeks truth; philosophy, only usefulness.",
+     "Science gives opinions; philosophy, proven truths."
     ],
     "a": 1,
     "fb": "Science investigates specific fields; philosophy, radical and universal, asks about the whole."
@@ -3478,8 +3478,8 @@ const QUIZZES = {
    {
     "q": "A scientific hypothesis is…",
     "o": [
-     "a law that has already been proved.",
-     "a provisional answer to a problem, which must be possible to test.",
+     "a law already proved that nobody can dispute.",
+     "a provisional answer that must be possible to test.",
      "a religious belief.",
      "an unimportant opinion."
     ],
@@ -3489,10 +3489,10 @@ const QUIZZES = {
    {
     "q": "According to Popper, a theory is scientific if…",
     "o": [
-     "nobody disputes it.",
-     "can be put to the test and, in principle, refuted (falsification).",
-     "it is very old.",
-     "many believe it."
+     "it is so well proved that nobody can dispute it.",
+     "it can be put to the test and could be refuted.",
+     "it is very old and nobody has changed it.",
+     "it is supported by most scientists."
     ],
     "a": 1,
     "fb": "Criterion of falsification: what is scientific must be able to be put to the test and, in principle, refuted."
@@ -3547,7 +3547,7 @@ const QUIZZES = {
      "facts weigh more than emotions.",
      "emotions and beliefs weigh more than facts in forming opinion.",
      "lying disappears.",
-     "science is always right."
+     "science is always right and nobody dares to question its results."
     ],
     "a": 1,
     "fb": "In post-truth, emotion and belief weigh more than objective fact."
@@ -3556,7 +3556,7 @@ const QUIZZES = {
     "q": "‘Confirmation bias’ consists of…",
     "o": [
      "looking for and believing only what confirms what we already think.",
-     "accepting any piece of data without a filter.",
+     "accepting any piece of data without a filter, wherever it comes from.",
      "doubting absolutely everything.",
      "changing our mind all the time."
     ],
@@ -3564,12 +3564,12 @@ const QUIZZES = {
     "fb": "We tend to focus on what proves us right and ignore what contradicts us."
    },
    {
-    "q": "An ‘echo chamber’ (or bubble) is…",
+    "q": "An ‘echo chamber’ is…",
     "o": [
-     "a soundproofed room.",
-     "an environment where we only hear opinions like our own.",
-     "a type of loudspeaker.",
-     "a scientific network."
+     "a room where journalists check the news.",
+     "a community where we only hear opinions like our own.",
+     "a network where all opinions are discussed on equal terms.",
+     "a network of scientists who repeat the same tests."
     ],
     "a": 1,
     "fb": "In the echo chamber the same ideas are reinforced and opposing ones do not get in."
@@ -3579,7 +3579,7 @@ const QUIZZES = {
     "o": [
      "share it quickly if it is eye-catching.",
      "verify it with reliable sources before believing or spreading it.",
-     "believe it if it has lots of ‘likes’.",
+     "believe it if many people share it and it has a lot of ‘likes’.",
      "always ignore information."
     ],
     "a": 1,
@@ -3605,10 +3605,10 @@ const QUIZZES = {
    {
     "q": "The branch that investigates what knowledge is, where it comes from and what truth is, is called…",
     "o": [
-     "anthropology.",
-     "epistemology or theory of knowledge.",
-     "political philosophy.",
-     "aesthetics."
+     "philosophical or cultural anthropology.",
+     "epistemology or gnoseology.",
+     "political philosophy or theory of the State.",
+     "aesthetics or philosophy of art."
     ],
     "a": 1,
     "fb": "Epistemology, or the theory of knowledge."
@@ -3618,7 +3618,7 @@ const QUIZZES = {
     "o": [
      "Beauty and art.",
      "Good and evil, and how we ought to act.",
-     "The validity of reasoning.",
+     "The validity of arguments and the study of fallacies.",
      "What exists."
     ],
     "a": 1,
@@ -3638,7 +3638,7 @@ const QUIZZES = {
    {
     "q": "What does aesthetics study?",
     "o": [
-     "Scientific knowledge.",
+     "Scientific knowledge: its methods and its limits.",
      "Beauty and art, and our judgements about the beautiful.",
      "Moral conduct.",
      "The structure of arguments."
@@ -3693,8 +3693,8 @@ const QUIZZES = {
    {
     "q": "How do ethics and political philosophy differ?",
     "o": [
-     "They do not, they are the same.",
-     "Ethics focuses on action and the good; politics, on life in community (justice, power).",
+     "In nothing at all: both say which laws a government should pass.",
+     "Ethics thinks about how to act; politics, about how to live together.",
      "Ethics studies beauty.",
      "Politics studies reasoning."
     ],
@@ -3704,10 +3704,10 @@ const QUIZZES = {
    {
     "q": "Ontology is the part of metaphysics that studies…",
     "o": [
-     "art.",
+     "art: what beauty is and what makes a work valuable.",
      "being as being: what ‘to be’ means and what exists.",
-     "moral norms.",
-     "fallacies."
+     "moral norms: what we ought to do and why they are binding.",
+     "fallacies: why some arguments seem valid."
     ],
     "a": 1,
     "fb": "Ontology: the study of being and of what exists."
@@ -3715,10 +3715,10 @@ const QUIZZES = {
    {
     "q": "Why is philosophy divided into branches?",
     "o": [
-     "Because each philosopher invents their own.",
+     "Because each philosopher invents a branch of their own so as not to repeat earlier ones.",
      "Because its subject matter is very broad and each branch focuses on a type of question.",
-     "Because science demands it.",
-     "Because that makes it easier to pass."
+     "Because science has taken topics away from it and only loose pieces are left.",
+     "Because each branch answers the questions of a different period of history."
     ],
     "a": 1,
     "fb": "Its subject matter being so broad, philosophy is organised into disciplines according to the type of question."
@@ -3733,9 +3733,9 @@ const QUIZZES = {
     "q": "What is the difference between ethics and morality?",
     "o": [
      "They are exact synonyms.",
-     "Morality is the lived norms of a community; ethics reflects philosophically on them.",
-     "Ethics is religious and morality is scientific.",
-     "Morality is collective and ethics is individual."
+     "Morality is the norms people live by; ethics reflects on them.",
+     "Ethics is the religious norms; morality, those that come from science.",
+     "Morality studies customs; ethics makes people follow them."
     ],
     "a": 1,
     "fb": "Morality is the set of norms and values actually held; ethics is rational reflection on what we ought to do and why."
@@ -3743,8 +3743,8 @@ const QUIZZES = {
    {
     "q": "A FORMAL ethics, like Kant’s, is characterised by…",
     "o": [
-     "Saying what the specific good to be sought is.",
-     "Giving the form of duty (that the norm be universalisable) without fixing a content.",
+     "Saying which specific good must be sought, such as happiness.",
+     "Giving the form of duty (that it be universalisable) without fixing a content.",
      "Basing morality on pleasure.",
      "Measuring the consequences of each act."
     ],
@@ -3754,10 +3754,10 @@ const QUIZZES = {
    {
     "q": "For Aristotle, happiness (eudaimonia) is attained…",
     "o": [
-     "By accumulating immediate pleasures.",
-     "By doing one’s duty for duty’s sake.",
+     "By seeking the pleasure of each moment, without thinking of tomorrow.",
+     "By doing duty for duty’s sake, even if it makes us unhappy.",
      "By developing virtue, as a mean, throughout life.",
-     "By avoiding all emotion."
+     "By switching off all emotions, so that nothing affects us."
     ],
     "a": 2,
     "fb": "Eudaimonia is the good life achieved through virtue, understood as a mean guided by reason."
@@ -3776,7 +3776,7 @@ const QUIZZES = {
    {
     "q": "The Kantian categorical imperative commands…",
     "o": [
-     "Always seeking the greatest pleasure.",
+     "Always seeking the action that gives the most happiness to the most people.",
      "Always treating humanity as an end, never merely as a means.",
      "Obeying authority.",
      "Acting according to what you feel at each moment."
@@ -3787,7 +3787,7 @@ const QUIZZES = {
    {
     "q": "Hume’s moral emotivism holds that…",
     "o": [
-     "Morality is deduced from pure reason.",
+     "Morality is deduced from pure reason, without taking feelings into account.",
      "Moral judgements express feelings of approval or rejection.",
      "The good is objective and measurable.",
      "Morality can only be founded by religion."
@@ -3978,7 +3978,7 @@ const QUIZZES = {
      "That they are interested in political parties.",
      "That they live in society only out of obligation.",
      "That they fulfil themselves as a person by living in community (the polis).",
-     "That politics is a modern invention."
+     "That politics is an invention that only serves those who are in charge of others."
     ],
     "a": 2,
     "fb": "Zoon politikon: life in common (the polis) is natural and makes us persons."
@@ -3986,7 +3986,7 @@ const QUIZZES = {
    {
     "q": "According to the contractualists, where does the State get its power from?",
     "o": [
-     "From nature, as in Aristotle.",
+     "From human nature, which is social, as in Aristotle.",
      "From a pact or social contract between individuals.",
      "Only from military force.",
      "From religious tradition."
@@ -3997,10 +3997,10 @@ const QUIZZES = {
    {
     "q": "What does Hobbes defend?",
     "o": [
-     "An absolute sovereign who guarantees peace and avoids the ‘war of all against all’.",
-     "Separation of powers and the right to rebel.",
-     "Direct popular sovereignty.",
-     "The abolition of the State."
+     "An absolute sovereign who prevents the ‘war of all against all’.",
+     "The separation of powers and the right to rebel against the king.",
+     "Direct government by all the citizens in an assembly.",
+     "Life without a State, because human beings are good."
     ],
     "a": 0,
     "fb": "Out of fear of insecurity, everyone hands power over to the Leviathan."
@@ -4008,10 +4008,10 @@ const QUIZZES = {
    {
     "q": "What does Locke contribute compared with Hobbes?",
     "o": [
-     "An even more absolute power.",
+     "An even more absolute power, with no separation or rights to limit it.",
      "Natural rights, separation of powers and limits on power (liberal State).",
-     "The general will.",
-     "Government by philosophers."
+     "The general will, which makes everyone seek the common good.",
+     "Government by philosophers, who are the ones that know the good."
     ],
     "a": 1,
     "fb": "Locke: a limited pact made with consent; the root of liberalism."
@@ -4021,7 +4021,7 @@ const QUIZZES = {
     "o": [
      "Hide the laws from citizens.",
      "Choose fair rules without knowing what place you will occupy in society.",
-     "Defend inequality as natural.",
+     "Argue that inequality is natural and that nobody is able to correct it.",
      "Eliminate democracy."
     ],
     "a": 1,
@@ -4041,8 +4041,8 @@ const QUIZZES = {
    {
     "q": "What is a ‘rule of law’ State?",
     "o": [
-     "One in which the government too is subject to the law and guarantees rights.",
-     "One in which whoever has the most money rules.",
+     "One in which the government too is subject to the law.",
+     "One in which the government makes and changes the law when it suits it.",
      "A State without laws.",
      "A State governed by the military."
     ],
@@ -4058,10 +4058,10 @@ const QUIZZES = {
    {
     "q": "What does the shift ‘from myth to logos’ express?",
     "o": [
-     "That people stop telling stories.",
-     "That religion disappears completely.",
+     "That people stop telling stories and start writing books.",
+     "That religion disappears completely and that science comes to take its place.",
      "That we move from explaining the world with gods to seeking its causes with reason.",
-     "That philosophy is born in Rome."
+     "That poets take the place of priests in the city."
     ],
     "a": 2,
     "fb": "Logos (reason) replaces myth as a way of explaining nature: philosophy is born."
@@ -4070,9 +4070,9 @@ const QUIZZES = {
     "q": "What were the Presocratics looking for with the ‘arkhé’?",
     "o": [
      "The first principle or reality from which everything comes.",
-     "The name of the gods.",
-     "The rules of politics.",
-     "The way to be happy."
+     "The name of the god who first put the world in order.",
+     "The rules that all well-governed cities ought to follow.",
+     "The way of living that makes people happy."
     ],
     "a": 0,
     "fb": "The arkhé is the originating principle of the physis (nature)."
@@ -4102,10 +4102,10 @@ const QUIZZES = {
    {
     "q": "What does Xenophanes of Colophon criticise?",
     "o": [
-     "The use of reason.",
-     "The existence of water.",
+     "The use of reason to explain natural phenomena.",
+     "The idea that everything comes from water, as Thales said.",
      "Anthropomorphic gods, made in the image of humans.",
-     "Geometry."
+     "The study of numbers carried out by the Pythagoreans."
     ],
     "a": 2,
     "fb": "‘If horses had gods, they would be horses’: a criticism of gods made in our image."
@@ -4114,9 +4114,9 @@ const QUIZZES = {
     "q": "According to Parmenides of Elea, change…",
     "o": [
      "Is an illusion of the senses: being is one and unmoving.",
-     "Is the only reality.",
-     "Is explained by number.",
-     "Depends on air."
+     "Is the only reality: nobody steps twice into the same river.",
+     "Is explained by numbers and their proportions.",
+     "Happens when atoms come together and separate."
     ],
     "a": 0,
     "fb": "For Parmenides, ‘being is and non-being is not’: reality is one, eternal and unmoving."
@@ -4124,9 +4124,9 @@ const QUIZZES = {
    {
     "q": "Why are the Presocratics called ‘physicists’?",
     "o": [
-     "Because they did laboratory experiments.",
-     "Because they were athletes.",
-     "Because they wrote in verse.",
+     "Because they carried out laboratory experiments to test their theories.",
+     "Because they took care of the body as much as the soul, like good Greeks.",
+     "Because they believed that only what can be touched exists.",
      "Because they study the physis (nature), seeking its principle."
     ],
     "a": 3,
@@ -4141,10 +4141,10 @@ const QUIZZES = {
    {
     "q": "What concerns the Hellenistic schools above all?",
     "o": [
-     "The structure of the atom.",
-     "The organisation of the ideal State.",
+     "What matter the world is made of and how it became ordered.",
+     "How to organise an ideal State governed by the wisest.",
      "How to attain happiness and serenity in an unstable world.",
-     "The origin of the universe."
+     "How to prove by reason that God created the world."
     ],
     "a": 2,
     "fb": "After Alexander, philosophy focuses on how to live well and without disturbance."
@@ -4153,9 +4153,9 @@ const QUIZZES = {
     "q": "For Epicurus, happiness consists of…",
     "o": [
      "Serene pleasure and the absence of pain and disturbance (ataraxia).",
-     "Power and wealth.",
-     "Suspending all judgement.",
-     "Fulfilling one’s destiny."
+     "The power and wealth that make it possible to fulfil every desire.",
+     "Suspending all judgement, because nothing can be known for certain.",
+     "Playing the part that fate has given to each of us."
     ],
     "a": 0,
     "fb": "Epicureanism: moderate pleasure, satisfying only natural and necessary desires."
@@ -4163,9 +4163,9 @@ const QUIZZES = {
    {
     "q": "What do the Stoics (Zeno, Seneca) defend?",
     "o": [
-     "Seeking the greatest possible pleasure.",
-     "Doubting everything.",
-     "Giving up life in society.",
+     "Seeking serene pleasure and withdrawing to a garden with friends.",
+     "Doubting everything and never asserting anything, so as to live in peace.",
+     "Giving up social norms and living in the street, like Diogenes.",
      "Living according to reason and accepting with serenity what does not depend on us."
     ],
     "a": 3,
@@ -4175,8 +4175,8 @@ const QUIZZES = {
     "q": "The ‘autarky’ of the Cynics (Diogenes) is…",
     "o": [
      "Government by one person alone.",
-     "Being self-sufficient, living according to nature without luxuries or conventions.",
-     "The suspension of judgement.",
+     "Being self-sufficient, without luxuries or conventions.",
+     "Suspending judgement about everything that is doubtful.",
      "Fear of the gods."
     ],
     "a": 1,
@@ -4185,9 +4185,9 @@ const QUIZZES = {
    {
     "q": "What do the Sceptics (Pyrrho) propose?",
     "o": [
-     "That we already know the whole truth.",
+     "Calmly accepting the fate laid down by the reason of the world.",
      "Living according to the general will.",
-     "Suspending judgement (epoché), since we cannot be sure of anything, in order to achieve tranquillity.",
+     "Suspending judgement (epoché) in order to attain tranquillity.",
      "Worshipping number."
     ],
     "a": 2,
@@ -7683,7 +7683,7 @@ const QUIZZES = {
      "The third Thursday in November"
     ],
     "a": 3,
-    "fb": "In 2008 UNESCO declared World Philosophy Day, celebrated on the third Thursday in November, considering philosophy a ‘school of freedom and solidarity’."
+    "fb": "In 2005 UNESCO declared World Philosophy Day, celebrated on the third Thursday in November, considering philosophy a ‘school of freedom and solidarity’."
    },
    {
     "q": "That mythical thought is ‘indeterminist or arbitrary’ means that…",
@@ -8020,7 +8020,7 @@ const QUIZZES = {
     "q": "What criticism did Kant make of metaphysics in the Critique of Pure Reason (1781)?",
     "o": [
      "That reason alone, without any experience, can know God with certainty",
-     "That we know only what can be given in experience, so there can be no scientific knowledge of the soul, the world as a totality or God",
+     "That there can be scientific knowledge only of what can be given in experience",
      "That metaphysical statements are meaningless because they are neither verifiable by experience nor logical truths",
      "That metaphysics is useless because physics has already answered all its questions"
     ],
@@ -8033,7 +8033,7 @@ const QUIZZES = {
      "Because the senses show that everything changes ceaselessly",
      "Because sensible things are imperfect copies of the Forms",
      "Because the order of the world is a constant tension between opposites",
-     "Because to change is to pass from non-being to being, and non-being cannot even be thought"
+     "Because change presupposes a non-being, and non-being cannot be thought"
     ],
     "a": 3,
     "fb": "For Parmenides, what is, is, and what is not, is not. Since changing and moving imply ‘non-being’, being is one, eternal, motionless and unchanging. If reason and the senses clash, reason rules."
@@ -8154,7 +8154,7 @@ const QUIZZES = {
      "Explaining how the brain does calculations",
      "Building a machine that passes the Turing test",
      "Proving that the mind is a non-physical substance",
-     "Explaining why subjective experience exists, what it feels like to see red"
+     "Explaining why subjective experience exists"
     ],
     "a": 3,
     "fb": "Even if a machine passed every test, it would remain to explain why subjective experience exists: what it feels like to see red. Chalmers named it so in 1995."
@@ -8173,7 +8173,7 @@ const QUIZZES = {
    {
     "q": "How does Newton differ from Leibniz in his idea of time?",
     "o": [
-     "For Newton, time is absolute and flows equally for everything; for Leibniz, it is relative: the order in which things happen",
+     "For Newton, time is absolute; for Leibniz, it is the order of events",
      "For Newton, only the present exists; for Leibniz, the past and the future too",
      "For Newton, time depends on the observer; for Leibniz, it is a universal clock",
      "They do not differ: both thought that time is an illusion"
@@ -8186,7 +8186,7 @@ const QUIZZES = {
     "o": [
      "That we are free whenever we act without coercion",
      "That the future depends only on our decisions",
-     "That everything that happens is the necessary result of what came before and of the laws of nature",
+     "That everything that happens is the necessary result of what came before",
      "That there are events that do not necessarily follow from earlier ones"
     ],
     "a": 2,
@@ -8196,7 +8196,7 @@ const QUIZZES = {
     "q": "If quantum physics describes processes that can only be predicted in terms of probability, is it proved that we are free?",
     "o": [
      "No, because quantum physics proves hard determinism",
-     "No: that something happens by chance does not make it free; a decision that depended on a lottery among particles would be no more yours",
+     "No: the fact that something happens by chance does not make it a free decision",
      "Yes: if there is chance, our decisions are free",
      "Yes, because indeterminism and libertarianism mean the same"
     ],
@@ -8220,7 +8220,7 @@ const QUIZZES = {
      "From the order of nature, like that of a watch",
      "From the chain of causes that we observe in the world",
      "From what it is advisable to believe in order to gain infinite happiness",
-     "Only from the concept of God: that than which nothing greater can be thought"
+     "Only from the concept of God: the greatest thing that can be thought"
     ],
     "a": 3,
     "fb": "The ontological argument starts only from the concept: if that being existed only in thought, we could think of something greater. Gaunilo replied with the most perfect island, and Kant objected that existence is not a property that is added to a concept."
@@ -8250,9 +8250,9 @@ const QUIZZES = {
    {
     "q": "What does the problem of evil raise?",
     "o": [
-     "That it is advisable to believe in God even if this cannot be proved",
+     "That it is wise to believe in God, even though his existence cannot be proved",
      "That from an ordered world a designer can be deduced",
-     "That, if God is all-powerful, all-knowing and completely good, it is not understood why the suffering of the innocent exists",
+     "That it is hard to see how a good and all-powerful God allows evil",
      "That evil is the price of human freedom"
     ],
     "a": 2,
@@ -8262,9 +8262,9 @@ const QUIZZES = {
     "q": "What does Pascal’s wager aim to do?",
     "o": [
      "Prove that God exists from his concept",
-     "Show that we cannot know whether God exists",
+     "To prove that we cannot know with certainty whether God exists",
      "Explain the order of nature",
-     "Show that it is advisable to believe: if God exists an infinite happiness is gained, and if he does not exist little is lost"
+     "To show that it is wise to believe: there is much to gain and little to lose"
     ],
     "a": 3,
     "fb": "Pascal does not aim to prove that God exists, but that it is advisable to believe. His critics point out that the calculation would hold for any god who promises infinite rewards, and ask whether one can believe out of convenience."
@@ -8274,7 +8274,7 @@ const QUIZZES = {
     "o": [
      "Agnosticism affirms that God exists; fideism, that he does not exist",
      "Fideism holds that we cannot know; agnosticism, that God is reached through faith",
-     "Agnosticism holds that we cannot know whether God exists; fideism, that God is reached through faith and not through reason",
+     "Agnosticism says that we cannot know whether there is a God; fideism, that God is reached through faith",
      "They are the same: both deny that God exists"
     ],
     "a": 2,
@@ -8559,10 +8559,10 @@ const QUIZZES = {
    {
     "q": "What is the difference between ‘Socrates ∈ humans’ and ‘humans ⊆ mortals’?",
     "o": [
-     "None: both say ‘is’.",
-     "The first is the membership of an individual in a class; the second, the inclusion of one class in another.",
-     "The first is inclusion and the second membership.",
-     "Both are membership."
+     "None: both sentences say that one thing is equal to the other.",
+     "The first is membership of a class; the second, inclusion in another class.",
+     "The first is inclusion of a class; the second, membership of an individual.",
+     "The first is about a proper name; the second, about two individuals."
     ],
     "a": 1,
     "fb": "Inclusion can be chained (humans ⊆ mortals ⊆ living beings); membership cannot: Socrates is a member of the class of humans, but he is not a species."
@@ -8603,8 +8603,8 @@ const QUIZZES = {
    {
     "q": "Which drawback of Euler diagrams did Venn solve?",
     "o": [
-     "Euler could not draw more than two classes.",
-     "With Euler you have to know how the classes are arranged; if you do not, you need several drawings.",
+     "Euler could not draw more than two classes in a single diagram.",
+     "With Euler you have to know in advance how the classes are placed.",
      "Euler used squares instead of circles.",
      "Euler’s diagrams were no use for the syllogism."
     ],
@@ -8625,10 +8625,10 @@ const QUIZZES = {
    {
     "q": "The syllogism Darapti (all M are P; all M are S; therefore some S are P)…",
     "o": [
-     "Is valid in any logic.",
-     "Is not valid in any logic.",
-     "Is valid for Aristotle, but not for modern logic if there are no M.",
-     "Is valid only if there are no M."
+     "Is valid in any logic, because its premises are universal.",
+     "Is never valid, because the conclusion is particular.",
+     "Is valid for Aristotle; in modern logic, only if there is some M.",
+     "Is valid in modern logic, but it was not valid for Aristotle."
     ],
     "a": 2,
     "fb": "The two universal premises do not put any ✕ in the Venn diagram. You need to add that there is at least one M for the conclusion to appear."
@@ -9883,9 +9883,9 @@ const QUIZZES = {
    {
     "q": "What did Carol Gilligan’s objection to Kohlberg consist of?",
     "o": [
-     "That Kohlberg measured maturity only by the yardstick of justice and left out the voice of care",
+     "That he measured maturity only by justice and forgot about care",
      "That the stages are not gone through in order",
-     "That the Heinz dilemma was too easy",
+     "That the Heinz dilemma was too easy to measure maturity",
      "That morality cannot be studied scientifically"
     ],
     "a": 0,
@@ -9928,7 +9928,7 @@ const QUIZZES = {
     "q": "A classmate says: ‘Cortina’s ethics of minimums is a weak morality, one of little effort, happy to settle for little’. What has she misunderstood?",
     "o": [
      "That the minimums are in fact optional",
-     "That ‘minimums’ refers to the extent (what is shared by everyone), not to a low level of demand",
+     "That ‘minimum’ means what is common to all, not a low demand",
      "That the minimums are proposed by each person on their own",
      "That the minimums and the maximums are the same thing"
     ],
@@ -9940,7 +9940,7 @@ const QUIZZES = {
     "o": [
      "The morality of a religion imposed on the whole of society",
      "A code that obliges everyone to share the same idea of happiness",
-     "The shared morality of a plural society: common values and rights, without imposing beliefs",
+     "The common morality of a plural society, without imposing beliefs",
      "Giving up having any values at all so as not to bother anyone"
     ],
     "a": 2,
@@ -9950,7 +9950,7 @@ const QUIZZES = {
     "q": "According to dialogical ethics (Apel and Habermas), when is a norm just?",
     "o": [
      "When the majority dictates it, even if some of those affected do not accept it",
-     "When all those affected could accept it after a dialogue on equal terms, with no deception or coercion",
+     "When everyone affected could accept it after a dialogue between equals",
      "When it produces the greatest pleasure for the greatest number",
      "When each person decides on their own what seems right to them"
     ],
